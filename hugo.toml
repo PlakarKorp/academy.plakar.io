@@ -1,0 +1,86 @@
+baseURL = "https://academy.plakar.io/"
+title = "Plakar Academy"
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = true
+enableRobotsTXT = true
+enableGitInfo = false
+disableKinds = ["taxonomy", "term", "RSS"]
+timeZone = "UTC"
+
+[params]
+  tagline = "Teaching the next generation of data protection professionals."
+  repo = "https://github.com/PlakarKorp/academy.plakar.io"
+  discord = "https://plakar.io/discord"
+  reddit = "https://www.reddit.com/r/plakar/"
+  plakar = "https://www.plakar.io"
+  contact = "academy@plakar.io"
+
+[languages]
+  [languages.en]
+    label = "English"
+    locale = "en"
+    weight = 1
+    [languages.en.params]
+      description = "Free, open, hands-on courses on backup, disaster recovery and data resilience, with ready-to-teach materials for educators."
+  [languages.fr]
+    label = "Français"
+    locale = "fr"
+    weight = 2
+    [languages.fr.params]
+      description = "Cours gratuits, ouverts et pratiques sur la sauvegarde, la reprise après sinistre et la résilience des données, avec des ressources prêtes à enseigner."
+  [languages.es]
+    label = "Español"
+    locale = "es"
+    weight = 3
+    [languages.es.params]
+      description = "Cursos gratuitos, abiertos y prácticos sobre copias de seguridad, recuperación ante desastres y resiliencia de datos, con materiales listos para enseñar."
+  [languages.pt-br]
+    label = "Português (Brasil)"
+    locale = "pt-BR"
+    weight = 4
+    [languages.pt-br.params]
+      description = "Cursos gratuitos, abertos e práticos sobre backup, recuperação de desastres e resiliência de dados, com materiais prontos para ensinar."
+
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = false
+  [markup.goldmark.parser.attribute]
+    block = true
+  [markup.highlight]
+    noClasses = false
+    codeFences = true
+    guessSyntax = false
+  [markup.tableOfContents]
+    startLevel = 3
+    endLevel = 3
+
+[outputs]
+  home = ["HTML"]
+  section = ["HTML"]
+  page = ["HTML"]
+
+[sitemap]
+  changefreq = "weekly"
+
+[module]
+  [[module.mounts]]
+    source = "content"
+    target = "content"
+  [[module.mounts]]
+    source = ".build/fallback"
+    target = "content"
+  [[module.mounts]]
+    source = "assets"
+    target = "assets"
+  [[module.mounts]]
+    source = "static"
+    target = "static"
+  [[module.mounts]]
+    source = "layouts"
+    target = "layouts"
+  [[module.mounts]]
+    source = "i18n"
+    target = "i18n"
+  [[module.mounts]]
+    source = "data"
+    target = "data"

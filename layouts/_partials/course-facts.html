@@ -1,0 +1,13 @@
+{{- $v := . }}
+{{- $langs := slice }}{{ range $v.AllTranslations }}{{ if not .Params.fallback }}{{ $langs = $langs | append .Language.Label }}{{ end }}{{ end }}
+{{- $lessons := where $v.Pages "Params.kind" "!=" "reference" }}
+<dl>
+  <dt>{{ T "level" }}</dt><dd>{{ T (printf "level_%s" $v.Params.level) }}</dd>
+  <dt>{{ T "duration" }}</dt><dd>{{ T "hours" (dict "Count" $v.Params.duration_hours) }}</dd>
+  <dt>{{ T "lessons" }}</dt><dd>{{ len $lessons }}</dd>
+  <dt>{{ T "languages_available" }}</dt><dd>{{ delimit $langs ", " }}</dd>
+  <dt>{{ T "teacher_resources" }}</dt><dd>{{ if $v.Params.teacher_resources }}{{ T "available" }}{{ else }}{{ T "not_available" }}{{ end }}</dd>
+  <dt>{{ T "certificate" }}</dt><dd>{{ if eq $v.Params.certificate "completion" }}{{ T "available" }}{{ else }}{{ T "not_available" }}{{ end }}</dd>
+  <dt>{{ T "course_version" }}</dt><dd>{{ $v.Params.version }}</dd>
+  <dt>{{ T "tested_with" }}</dt><dd>Plakar {{ $v.Params.plakar }}</dd>
+</dl>

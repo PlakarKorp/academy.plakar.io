@@ -1,0 +1,17 @@
+{{- $d := partial "course-data.html" . }}
+{{- $v := $d.version }}
+<article class="card course-card">
+  <div>
+    <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+    <p>{{ $v.Params.summary }}</p>
+    <ul class="meta-list">
+      <li>{{ partial "icon.html" "book-open-line" }} {{ T (printf "level_%s" $v.Params.level) }}</li>
+      <li>{{ partial "icon.html" "time-line" }} {{ T "hours" (dict "Count" $v.Params.duration_hours) }}</li>
+      <li>{{ partial "icon.html" "terminal-box-line" }} {{ T "lesson_count" (dict "Count" (len $d.lessons)) }}</li>
+      {{- if $v.Params.teacher_resources }}<li>{{ partial "icon.html" "team-line" }} {{ T "teacher_resources" }}</li>{{ end }}
+    </ul>
+  </div>
+  <div class="course-card-actions">
+    <a class="btn btn-primary btn-small" href="{{ .RelPermalink }}">{{ T "view_course" }} {{ partial "icon.html" "arrow-right-line" }}</a>
+  </div>
+</article>

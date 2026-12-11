@@ -1,0 +1,18 @@
+{{- if .IsHome }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "EducationalOrganization" "name" "Plakar Academy" "url" site.Home.Permalink "description" site.Language.Params.description "parentOrganization" (dict "@type" "Organization" "name" "PlakarKorp" "url" "https://www.plakar.io") | jsonify | safeJS }}</script>
+{{- else }}
+{{- $items := slice }}
+{{- $pos := 1 }}
+{{- range .Ancestors.Reverse }}{{ if ne .Params.layout "course-version" }}
+{{- $items = $items | append (dict "@type" "ListItem" "position" $pos "name" (cond .IsHome "Academy" .Title) "item" .Permalink) }}{{ $pos = add $pos 1 }}
+{{- end }}{{ end }}
+{{- $items = $items | append (dict "@type" "ListItem" "position" $pos "name" .Title "item" .Permalink) }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $items | jsonify | safeJS }}</script>
+{{- if eq .Params.layout "course" }}
+{{- $v := cond (isset .Params "current") (.GetPage .Params.current) . }}
+{{- with $v }}
+{{- $langs := slice }}{{ range .AllTranslations }}{{ if not .Params.fallback }}{{ $langs = $langs | append .Language.Locale }}{{ end }}{{ end }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "Course" "name" .Title "description" .Params.summary "url" $.Permalink "inLanguage" $langs "isAccessibleForFree" true "educationalLevel" .Params.level "teaches" .Params.skills "coursePrerequisites" .Params.prerequisites "license" "https://creativecommons.org/licenses/by/4.0/" "provider" (dict "@type" "Organization" "name" "Plakar Academy" "url" site.Home.Permalink) "hasCourseInstance" (dict "@type" "CourseInstance" "courseMode" "online" "courseWorkload" (printf "PT%dH" (int .Params.duration_hours))) "offers" (dict "@type" "Offer" "category" "Free" "price" 0 "priceCurrency" "EUR") | jsonify | safeJS }}</script>
+{{- end }}
+{{- end }}
+{{- end }}

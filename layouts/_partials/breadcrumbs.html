@@ -1,0 +1,12 @@
+{{- $crumbs := slice }}
+{{- range .Ancestors.Reverse }}{{ if not .IsHome }}{{ $crumbs = $crumbs | append . }}{{ end }}{{ end }}
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="{{ "/" | relLangURL }}">Academy</a></li>
+    {{- range $crumbs }}
+    {{- if ne .Params.layout "course-version" }}
+    <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+    {{- end }}
+    {{- end }}
+  </ol>
+</nav>

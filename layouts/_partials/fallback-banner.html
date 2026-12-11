@@ -1,0 +1,6 @@
+{{- if .Params.fallback }}
+<p class="fallback-banner" role="note">
+  {{ partial "icon.html" "information-line" }}
+  <span>{{ T "fallback_notice" }} <a href="{{ site.Params.repo }}/blob/main/CONTRIBUTING.md#translating">{{ T "help_translate" }}</a>.</span>
+</p>
+{{- end }}

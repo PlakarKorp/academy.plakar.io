@@ -1,0 +1,7 @@
+<div class="page-head">
+  <div class="wrap">
+    {{ partial "breadcrumbs.html" . }}
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.summary }}<p class="lead">{{ . | markdownify }}</p>{{ end }}
+  </div>
+</div>

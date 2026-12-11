@@ -1,0 +1,29 @@
+---
+title: "Protect data with Plakar"
+layout: "course-version"
+summary: "Backup, restore, integrity, retention and scheduling, practised end to end on your own machine."
+level: "beginner"
+duration_hours: 8
+prerequisites: ["Comfortable with a Unix shell: files, directories, environment variables"]
+objectives: ["Explain the 3-2-1 rule, RPO and RTO, and apply them with independent stores", "Back up, restore and prove a restore is identical to the source", "Detect corruption and explain why independent copies matter", "Protect encryption keys without exposing them", "Write, preview and apply a retention policy", "Schedule verified backups and make failures visible"]
+skills: ["Backup", "Restore and restore drills", "Integrity verification", "Key management", "Off-site replication", "Retention policies", "Scheduling and monitoring"]
+plakar: ">=1.1.8 <1.2"
+teacher_resources: true
+certificate: "none"
+version: "1.0.0"
+status: "published"
+---
+
+Ten modules take you from installing Plakar to running scheduled, verified, multi-copy backups with a retention policy. Each module is a short explanation, a worked walkthrough, then exercises. Teachers get worked solutions through the Educator Program.
+
+**Audience.** Comfortable with a Unix shell. No prior Plakar or backup-tool knowledge needed.
+
+**Version.** Plakar Community v1.1.8 (the current stable release). Commands and flags follow the v1.1.8 manual pages; run `plakar help <command>` to check them on your install.
+
+**Time.** About 4 hours for modules 1–8, plus 1–2 hours for the capstone.
+
+## Conventions
+
+- `$` lines are commands you type. Lines without `$` are output or file content.
+- `<id>` stands for a snapshot ID printed by `plakar ls`. A short prefix is enough.
+- Exercises are graded: ★ direct practice, ★★ combine commands, ★★★ think it through.

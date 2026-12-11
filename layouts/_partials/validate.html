@@ -1,0 +1,43 @@
+{{- /* Content schema checks. Any failure stops the build with the file's path. */ -}}
+{{- $levels := slice "beginner" "intermediate" "advanced" }}
+{{- $labs := slice "none" "container" "vm" }}
+{{- $grading := slice "auto" "rubric" "none" }}
+{{- $status := slice "draft" "published" "retired" }}
+{{- $certs := slice "none" "completion" }}
+{{- with site.GetPage "/courses" }}
+{{- range .Sections }}
+  {{- $c := . }}
+  {{- if ne $c.Params.layout "course" }}{{ errorf "%s: a course root needs layout: course" $c.File.Path }}{{ end }}
+  {{- if not $c.Params.current }}{{ errorf "%s: missing 'current'" $c.File.Path }}{{ end }}
+  {{- range $c.Sections }}
+    {{- $v := . }}
+    {{- $f := $v.File.Path }}
+    {{- if not (in $levels $v.Params.level) }}{{ errorf "%s: level must be one of %v" $f $levels }}{{ end }}
+    {{- if not (in $status $v.Params.status) }}{{ errorf "%s: status must be one of %v" $f $status }}{{ end }}
+    {{- if not (in $certs $v.Params.certificate) }}{{ errorf "%s: certificate must be one of %v" $f $certs }}{{ end }}
+    {{- if not (findRE `^\d+\.\d+\.\d+$` (string $v.Params.version)) }}{{ errorf "%s: version must be MAJOR.MINOR.PATCH" $f }}{{ end }}
+    {{- range slice "summary" "plakar" "duration_hours" "objectives" "skills" "prerequisites" }}
+      {{- if not (index $v.Params .) }}{{ errorf "%s: missing '%s'" $f . }}{{ end }}
+    {{- end }}
+    {{- $lessons := where $v.Pages.ByWeight "Params.kind" "!=" "reference" }}
+    {{- range $i, $l := $lessons }}
+      {{- $lf := $l.File.Path }}
+      {{- if ne $l.Weight (add $i 1) }}{{ errorf "%s: weight %d out of order, expected %d" $lf $l.Weight (add $i 1) }}{{ end }}
+      {{- if not (in $labs $l.Params.lab) }}{{ errorf "%s: lab must be one of %v" $lf $labs }}{{ end }}
+      {{- range slice "summary" "duration_minutes" "objectives" "why" "expected_outcome" }}
+        {{- if not (index $l.Params .) }}{{ errorf "%s: missing '%s'" $lf . }}{{ end }}
+      {{- end }}
+      {{- range $qi, $q := $l.Params.check }}
+        {{- if or (lt (int $q.answer) 0) (ge (int $q.answer) (len $q.options)) }}{{ errorf "%s: check %d answer out of range" $lf (add $qi 1) }}{{ end }}
+        {{- if not $q.explain }}{{ errorf "%s: check %d has no explanation" $lf (add $qi 1) }}{{ end }}
+      {{- end }}
+      {{- $ex := sort ($l.Resources.Match "exercises/*") "Params.weight" }}
+      {{- range $ei, $e := $ex }}
+        {{- if ne $e.Params.id (printf "e%d" (add $ei 1)) }}{{ errorf "%s: exercise %d has id %q, expected e%d" $lf (add $ei 1) $e.Params.id (add $ei 1) }}{{ end }}
+        {{- if or (lt (int $e.Params.level) 1) (gt (int $e.Params.level) 3) }}{{ errorf "%s: exercise %s level must be 1 to 3" $lf $e.Params.id }}{{ end }}
+        {{- if not (in $grading $e.Params.gradable) }}{{ errorf "%s: exercise %s gradable must be one of %v" $lf $e.Params.id $grading }}{{ end }}
+      {{- end }}
+    {{- end }}
+  {{- end }}
+{{- end }}
+{{- end }}

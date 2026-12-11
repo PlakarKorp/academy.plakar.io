@@ -1,0 +1,35 @@
+{{ define "main" }}
+{{- $course := site.GetPage .Params.course }}
+{{- if not $course }}{{ errorf "%s: course %q not found" .File.Path .Params.course }}{{ end }}
+{{- $v := $course.GetPage .Params.version }}
+{{- $d := partial "course-data.html" $v }}
+{{ partial "page-head.html" . }}
+<div class="wrap page-wrap">
+  {{ partial "fallback-banner.html" . }}
+  <div class="prose">
+    <p><a href="{{ $course.RelPermalink }}">{{ $course.Title }}</a> · {{ T "course_version" }} {{ $v.Params.version }} · {{ T "tested_with" }} Plakar {{ $v.Params.plakar }}</p>
+    <h2>{{ T "objectives" }}</h2>
+    <ul>{{ range $v.Params.objectives }}<li>{{ . | markdownify }}</li>{{ end }}</ul>
+  </div>
+  <h2 style="margin-top:40px">{{ T "lessons" }}</h2>
+  <div class="table-scroll">
+    <table class="data-table">
+      <thead><tr><th>#</th><th>{{ T "lessons" }}</th><th>{{ T "duration" }}</th><th>{{ T "objectives" }}</th><th>{{ T "exercises" }}</th><th>Lab</th></tr></thead>
+      <tbody>
+      {{- range $i, $l := $d.lessons }}
+      {{- $ex := .Resources.Match "exercises/*" }}
+      <tr>
+        <td>{{ add $i 1 }}</td>
+        <td><a href="{{ .RelPermalink }}">{{ .Title }}</a></td>
+        <td>{{ T "minutes" (dict "Count" .Params.duration_minutes) }}</td>
+        <td><ul style="margin:0;padding-inline-start:1.1em">{{ range .Params.objectives }}<li>{{ . | markdownify }}</li>{{ end }}</ul></td>
+        <td>{{ len $ex }}{{ with $ex }} ({{ range $n := seq 3 }}{{ $c := len (where $ex "Params.level" $n) }}{{ if $c }}{{ $c }}{{ strings.Repeat $n "★" }} {{ end }}{{ end }}){{ end }}</td>
+        <td>{{ .Params.lab }}</td>
+      </tr>
+      {{- end }}
+      </tbody>
+    </table>
+  </div>
+  <div class="prose">{{ .Content }}</div>
+</div>
+{{ end }}

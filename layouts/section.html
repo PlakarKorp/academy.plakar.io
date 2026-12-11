@@ -1,0 +1,7 @@
+{{ define "main" }}
+{{ partial "page-head.html" . }}
+<div class="wrap page-wrap">
+  {{ partial "fallback-banner.html" . }}
+  <div class="prose">{{ .Content }}</div>
+</div>
+{{ end }}

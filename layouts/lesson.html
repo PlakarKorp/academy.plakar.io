@@ -1,0 +1,128 @@
+{{ define "main" }}
+{{- $v := .Parent }}
+{{- $d := partial "course-data.html" $v }}
+{{- $slug := path.Base (strings.TrimSuffix "/" .File.Dir) }}
+{{- $isRef := eq .Params.kind "reference" }}
+{{- $idx := -1 }}
+{{- range $i, $l := $d.lessons }}{{ if eq $l $ }}{{ $idx = $i }}{{ end }}{{ end }}
+{{- $total := len $d.lessons }}
+<div class="lesson-shell" data-course="{{ $d.key }}">
+  <aside class="lesson-side" id="lesson-side" aria-label="{{ T "lessons" }}">
+    <a class="course-name" href="{{ $d.root.RelPermalink }}">{{ $d.root.Title }}</a>
+    <div data-progress="{{ $d.key }}" data-total="{{ $total }}" data-slugs="{{ delimit $d.slugs " " }}">
+      <div class="progress-label"><span>{{ T "progress" }}</span><span data-progress-count>0 / {{ $total }}</span></div>
+      <div class="progress"><span></span></div>
+    </div>
+    <ol class="side-lessons">
+      {{- range $i, $l := $d.lessons }}
+      <li data-lesson="{{ index $d.slugs $i }}">
+        <a href="{{ .RelPermalink }}"{{ if eq $l $ }} aria-current="page"{{ end }}>
+          <span class="dot" aria-hidden="true">✓</span><span>{{ add $i 1 }}. {{ .Title }}</span>
+        </a>
+      </li>
+      {{- end }}
+      {{- range $d.refs }}
+      <li class="side-ref"><a href="{{ .RelPermalink }}"{{ if eq . $ }} aria-current="page"{{ end }}>{{ partial "icon.html" "file-text-line" }}<span>{{ .Title }}</span></a></li>
+      {{- end }}
+    </ol>
+    <p class="small-note">{{ T "progress_local" }}</p>
+  </aside>
+
+  <article class="lesson-main">
+    <header>
+      {{ partial "breadcrumbs.html" . }}
+      <button class="tool-btn side-toggle" type="button" data-side-toggle aria-controls="lesson-side" aria-expanded="false">{{ partial "icon.html" "menu-line" }} {{ T "lessons" }}</button>
+      <div class="lesson-kicker">
+        {{ if not $isRef }}<span>{{ T "lesson_of" (dict "n" (add $idx 1) "total" $total) }}</span>{{ end }}
+        {{ with .Params.duration_minutes }}<span>{{ partial "icon.html" "time-line" }} {{ T "minutes" (dict "Count" .) }}</span>{{ end }}
+        {{ with .Params.lab }}{{ if ne . "none" }}<span class="badge badge-quiet">{{ partial "icon.html" "terminal-box-line" }} lab: {{ . }}</span>{{ end }}{{ end }}
+      </div>
+      <h1>{{ .Title }}</h1>
+      {{ with .Params.summary }}<p class="lead">{{ . | markdownify }}</p>{{ end }}
+    </header>
+
+    {{ partial "fallback-banner.html" . }}
+
+    {{ with .Params.objectives }}
+    <section class="panel">
+      <h2>{{ partial "icon.html" "check-line" }} {{ T "objectives" }}</h2>
+      <ul>{{ range . }}<li>{{ . | markdownify }}</li>{{ end }}</ul>
+    </section>
+    {{ end }}
+
+    {{ with .Params.why }}
+    <section class="panel panel-why">
+      <h2>{{ partial "icon.html" "lightbulb-line" }} {{ T "why_it_matters" }}</h2>
+      <p>{{ . | markdownify }}</p>
+    </section>
+    {{ end }}
+
+    <div class="prose">{{ .Content }}</div>
+
+    {{ with .Params.expected_outcome }}
+    <section class="panel panel-outcome">
+      <h2>{{ partial "icon.html" "shield-check-line" }} {{ T "expected_outcome" }}</h2>
+      <p>{{ . | markdownify }}</p>
+    </section>
+    {{ end }}
+
+    {{- $ex := sort (.Resources.Match "exercises/*") "Params.weight" }}
+    {{ with $ex }}
+    <section class="exercises" id="exercises">
+      <h2>{{ T "exercises" }}</h2>
+      {{ range $i, $e := . }}
+      <div class="exercise" id="{{ .Params.id }}">
+        <div class="exercise-head">
+          <strong>{{ T "exercise" }} {{ add $i 1 }}</strong>
+          <span class="stars" aria-hidden="true">{{ strings.Repeat (int .Params.level) "★" }}</span>
+          <span class="badge badge-quiet">{{ T (printf "level_stars_%d" (int .Params.level)) }}</span>
+          {{ if eq .Params.gradable "auto" }}<span class="badge">{{ T "gradable_auto" }}</span>{{ else if eq .Params.gradable "rubric" }}<span class="badge badge-warm">{{ T "gradable_rubric" }}</span>{{ end }}
+        </div>
+        <div class="prose">{{ .Content }}</div>
+      </div>
+      {{ end }}
+    </section>
+    {{ end }}
+
+    {{ with .Params.check }}
+    <section class="panel" id="knowledge-check">
+      <h2>{{ partial "icon.html" "questionnaire-line" }} {{ T "knowledge_check" }}</h2>
+      <form class="quiz">
+        {{ range $qi, $q := . }}
+        <fieldset data-answer="{{ $q.answer }}">
+          <legend>{{ add $qi 1 }}. {{ $q.q | markdownify }}</legend>
+          {{ range $oi, $o := $q.options }}
+          <label><input type="radio" name="q{{ $qi }}" value="{{ $oi }}"> <span>{{ $o | markdownify }}</span></label>
+          {{ end }}
+          <p class="feedback" aria-live="polite"><strong data-verdict></strong> {{ $q.explain | markdownify }}</p>
+        </fieldset>
+        {{ end }}
+        <button class="btn btn-secondary btn-small" type="submit">{{ T "check_answers" }}</button>
+      </form>
+    </section>
+    {{ end }}
+
+    {{ with .Params.troubleshoot }}
+    <section class="panel panel-trouble">
+      <h2>{{ partial "icon.html" "alert-line" }} {{ T "troubleshooting" }}</h2>
+      <ul>{{ range . }}<li>{{ . | markdownify }}</li>{{ end }}</ul>
+    </section>
+    {{ end }}
+
+    {{ if not $isRef }}
+    <div class="complete-bar">
+      <button class="btn btn-primary" type="button" data-complete="{{ $slug }}" data-course="{{ $d.key }}" aria-pressed="false">{{ partial "icon.html" "check-line" }} <span data-label>{{ T "mark_complete" }}</span></button>
+    </div>
+    <nav class="pager" aria-label="{{ T "lessons" }}">
+      {{ if gt $idx 0 }}{{ with index $d.lessons (sub $idx 1) }}<a class="prev" href="{{ .RelPermalink }}"><small>{{ partial "icon.html" "arrow-left-line" }} {{ T "previous" }}</small>{{ .Title }}</a>{{ end }}{{ end }}
+      {{ if lt (add $idx 1) $total }}{{ with index $d.lessons (add $idx 1) }}<a class="next" href="{{ .RelPermalink }}"><small>{{ T "next" }} {{ partial "icon.html" "arrow-right-line" }}</small>{{ .Title }}</a>{{ end }}{{ end }}
+    </nav>
+    {{ end }}
+
+    <div class="page-tools">
+      <a href="{{ site.Params.repo }}/edit/main/content/{{ .File.Path }}">{{ partial "icon.html" "github-fill" }} {{ T "edit_page" }}</a>
+      <a href="{{ site.Params.repo }}/issues/new?title={{ printf "Course issue: %s" .Title | urlquery }}&body={{ printf "Page: %s\n\nWhat is wrong:\n" .Permalink | urlquery }}">{{ partial "icon.html" "alert-line" }} {{ T "report_problem" }}</a>
+    </div>
+  </article>
+</div>
+{{ end }}

@@ -1,0 +1,10 @@
+{{- /* Returns the version section and its ordered lessons for a course root or version page. */ -}}
+{{- $v := . -}}
+{{- with .Params.current }}{{ $v = $.GetPage . }}{{ end -}}
+{{- if not $v }}{{ errorf "%s: current version %q not found" .File.Path .Params.current }}{{ end -}}
+{{- $lessons := where $v.Pages.ByWeight "Params.kind" "!=" "reference" -}}
+{{- $refs := where $v.Pages.ByWeight "Params.kind" "reference" -}}
+{{- $root := cond (isset .Params "current") . $v.Parent -}}
+{{- $key := printf "%s@%s" (path.Base (strings.TrimSuffix "/" $root.File.Dir)) (path.Base (strings.TrimSuffix "/" $v.File.Dir)) -}}
+{{- $slugs := slice }}{{ range $lessons }}{{ $slugs = $slugs | append (path.Base (strings.TrimSuffix "/" .File.Dir)) }}{{ end -}}
+{{- return dict "version" $v "root" $root "lessons" $lessons "refs" $refs "key" $key "slugs" $slugs -}}

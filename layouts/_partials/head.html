@@ -1,0 +1,38 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{{- $title := cond .IsHome (printf "%s: %s" site.Title site.Params.tagline) (printf "%s | %s" .Title site.Title) }}
+<title>{{ $title }}</title>
+{{- $desc := or .Params.summary .Description site.Language.Params.description }}
+<meta name="description" content="{{ $desc | plainify }}">
+{{- $appearance := resources.Get "js/appearance-init.js" | js.Build (dict "minify" true) }}
+<script>{{ $appearance.Content | safeJS }}</script>
+{{- $css := slice (resources.Get "css/tokens.css") (resources.Get "css/syntax.css") (resources.Get "css/academy.css") | resources.Concat "css/academy.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+<link rel="preload" href="{{ "fonts/inter-latin-wght-normal.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
+<link rel="icon" href="{{ "favicon-96x96.png" | relURL }}" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}">
+{{- /* A fallback page is the English text under another language's URL:
+       it is not indexed, and points search engines at the English original. */}}
+{{- $en := index (where .AllTranslations "Lang" "en") 0 }}
+{{- if .Params.fallback }}
+<meta name="robots" content="noindex, follow">
+{{- with $en }}<link rel="canonical" href="{{ .Permalink }}">{{ end }}
+{{- else }}
+<link rel="canonical" href="{{ .Permalink }}">
+{{- range .AllTranslations }}{{ if not .Params.fallback }}
+<link rel="alternate" hreflang="{{ .Language.Locale }}" href="{{ .Permalink }}">
+{{- end }}{{ end }}
+{{- with $en }}<link rel="alternate" hreflang="x-default" href="{{ .Permalink }}">{{ end }}
+{{- end }}
+<meta property="og:site_name" content="{{ site.Title }}">
+<meta property="og:title" content="{{ .Title }}">
+<meta property="og:description" content="{{ $desc | plainify }}">
+<meta property="og:type" content="{{ cond .IsPage "article" "website" }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:locale" content="{{ replace site.Language.Locale "-" "_" }}">
+{{- range .Translations }}{{ if not .Params.fallback }}
+<meta property="og:locale:alternate" content="{{ replace .Language.Locale "-" "_" }}">
+{{- end }}{{ end }}
+<meta name="twitter:card" content="summary">
+{{- partial "structured-data.html" . }}

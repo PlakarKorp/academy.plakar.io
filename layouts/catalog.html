@@ -1,0 +1,17 @@
+{{ define "main" }}
+{{ partial "page-head.html" . }}
+<div class="wrap page-wrap">
+  {{ partial "fallback-banner.html" . }}
+  {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+  <div class="grid" style="margin-top:24px">
+    {{ range .Sections.ByWeight }}{{ if eq .Params.layout "course" }}{{ partial "course-card.html" . }}{{ end }}{{ end }}
+  </div>
+  {{ with .Params.planned }}
+  <aside class="planned">
+    <h3>{{ T "in_preparation" }}</h3>
+    <p>{{ T "in_preparation_note" }}</p>
+    <ul>{{ range . }}<li class="badge badge-quiet">{{ . }}</li>{{ end }}</ul>
+  </aside>
+  {{ end }}
+</div>
+{{ end }}

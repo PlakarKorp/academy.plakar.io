@@ -1,0 +1,7 @@
+{{- /* dict "src" "img/nestor/x.png" "alt" "..." "width" 340 */ -}}
+{{- $img := resources.Get .src -}}
+{{- if not $img }}{{ errorf "image %q not found" .src }}{{ end -}}
+{{- $w := or .width 340 -}}
+{{- $one := $img.Resize (printf "%dx webp q80" $w) -}}
+{{- $two := $img.Resize (printf "%dx webp q80" (mul $w 2)) -}}
+<img src="{{ $one.RelPermalink }}" srcset="{{ $one.RelPermalink }} 1x, {{ $two.RelPermalink }} 2x" width="{{ $one.Width }}" height="{{ $one.Height }}" alt="{{ .alt }}" loading="{{ or .loading "lazy" }}" decoding="async">

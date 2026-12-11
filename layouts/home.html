@@ -1,0 +1,113 @@
+{{ define "main" }}
+{{- partial "validate.html" . }}
+{{- $p := .Params }}
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Plakar Academy</p>
+      <h1>{{ $p.hero.title | safeHTML }}</h1>
+      <p class="lead">{{ $p.hero.lead }}</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="{{ "/learn/" | relLangURL }}">{{ T "start_learning" }} {{ partial "icon.html" "arrow-right-line" }}</a>
+        <a class="btn btn-secondary" href="{{ "/teach/" | relLangURL }}">{{ partial "icon.html" "team-line" }} {{ T "teach_with_plakar" }}</a>
+      </div>
+      <ul class="hero-badges" aria-label="{{ T "free_open" }}">
+        {{ range $p.hero.badges }}<li class="badge">{{ partial "icon.html" "check-line" }} {{ . }}</li>{{ end }}
+      </ul>
+    </div>
+    <div class="hero-art">
+      {{ partial "mascot.html" (dict "src" "img/nestor/nestor-v2.png" "alt" $p.hero.mascot_alt "width" 340 "loading" "eager") }}
+    </div>
+  </div>
+</section>
+
+{{ partial "fallback-banner.html" . }}
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">{{ $p.audiences.eyebrow }}</p>
+      <h2>{{ $p.audiences.title }}</h2>
+    </div>
+    <div class="grid grid-4">
+      {{ range $p.audiences.items }}
+      <a class="card card-link audience" href="{{ printf "/%s/" .path | relLangURL }}">
+        <span class="card-icon">{{ partial "icon.html" .icon }}</span>
+        <h3>{{ .title }}</h3>
+        <p>{{ .text }}</p>
+        <span class="more">{{ .cta }} {{ partial "icon.html" "arrow-right-line" }}</span>
+      </a>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+<section class="section section-soft">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">{{ T "nav_courses" }}</p>
+      <h2>{{ $p.courses.title }}</h2>
+      <p class="lead">{{ $p.courses.lead }}</p>
+    </div>
+    <div class="grid">
+      {{ with site.GetPage "/courses" }}{{ range .Sections.ByWeight }}{{ if eq .Params.layout "course" }}{{ partial "course-card.html" . }}{{ end }}{{ end }}{{ end }}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">{{ $p.approach.eyebrow }}</p>
+      <h2>{{ $p.approach.title }}</h2>
+      <p class="lead">{{ $p.approach.lead }}</p>
+    </div>
+    <ol class="steps">
+      {{ range $p.approach.steps }}<li><strong>{{ .title }}</strong><span>{{ .text }}</span></li>{{ end }}
+    </ol>
+  </div>
+</section>
+
+<section class="section section-soft">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">{{ $p.schools.eyebrow }}</p>
+      <h2 style="font-size:clamp(1.6rem,3vw,2.2rem);margin:0 0 12px">{{ $p.schools.title }}</h2>
+      <p class="lead">{{ $p.schools.lead }}</p>
+      <ul class="check-list">
+        {{ range $p.schools.points }}<li>{{ partial "icon.html" "check-line" }}<span>{{ . | markdownify }}</span></li>{{ end }}
+      </ul>
+      <a class="btn btn-primary" href="{{ "/institutions/" | relLangURL }}">{{ $p.schools.cta }} {{ partial "icon.html" "arrow-right-line" }}</a>
+    </div>
+    <div class="split-art">{{ partial "mascot.html" (dict "src" "img/nestor/nestor-speaker.png" "alt" $p.schools.mascot_alt "width" 240) }}</div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">{{ T "nav_educators" }}</p>
+      <h2 style="font-size:clamp(1.6rem,3vw,2.2rem);margin:0 0 12px">{{ $p.educators.title }}</h2>
+      <p class="lead">{{ $p.educators.lead }}</p>
+      <ul class="check-list">
+        {{ range $p.educators.points }}<li>{{ partial "icon.html" "check-line" }}<span>{{ . }}</span></li>{{ end }}
+      </ul>
+      <a class="btn btn-secondary" href="{{ "/educators/" | relLangURL }}">{{ $p.educators.cta }} {{ partial "icon.html" "arrow-right-line" }}</a>
+    </div>
+    <div class="split-art">{{ partial "mascot.html" (dict "src" "img/nestor/nestor-support.png" "alt" $p.educators.mascot_alt "width" 220) }}</div>
+  </div>
+</section>
+
+<section class="section section-soft">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">{{ T "language" }}</p>
+      <h2>{{ $p.languages.title }}</h2>
+      <p class="lead">{{ $p.languages.lead }}</p>
+    </div>
+    <ul class="lang-chips">
+      {{ range hugo.Sites }}{{ with .Language }}<li><a href="{{ printf "/%s/" .Lang | relURL }}" hreflang="{{ .Locale }}" lang="{{ .Locale }}">{{ .Label }}</a></li>{{ end }}{{ end }}
+    </ul>
+  </div>
+</section>
+{{ end }}

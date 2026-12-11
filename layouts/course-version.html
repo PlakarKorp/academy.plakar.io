@@ -1,0 +1,12 @@
+{{- /* A version's own URL forwards to the course page; its lessons keep their pinned URLs. */ -}}
+<!doctype html>
+<html lang="{{ site.Language.Locale }}">
+<head>
+<meta charset="utf-8">
+<title>{{ .Title }}</title>
+<link rel="canonical" href="{{ .Parent.Permalink }}">
+<meta name="robots" content="noindex, follow">
+<meta http-equiv="refresh" content="0; url={{ .Parent.RelPermalink }}">
+</head>
+<body><p><a href="{{ .Parent.RelPermalink }}">{{ .Parent.Title }}</a></p></body>
+</html>

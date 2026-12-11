@@ -1,0 +1,16 @@
+{{- $page := . }}
+<details class="lang-switch">
+  <summary aria-label="{{ T "language" }}">{{ partial "icon.html" "global-line" }}<span>{{ upper site.Language.Lang }}</span></summary>
+  <ul>
+    {{- range hugo.Sites }}{{ with .Language }}
+    {{- $lang := .Lang }}
+    {{- $target := index (where $page.AllTranslations "Lang" $lang) 0 }}
+    <li>
+      <a href="{{ with $target }}{{ .RelPermalink }}{{ else }}{{ printf "/%s/" $lang | relURL }}{{ end }}" hreflang="{{ .Locale }}" lang="{{ .Locale }}"{{ if eq $lang site.Language.Lang }} aria-current="true"{{ end }}>
+        <span>{{ .Label }}</span>
+        {{- with $target }}{{ if .Params.fallback }}<span class="lang-note">EN</span>{{ end }}{{ end }}
+      </a>
+    </li>
+    {{- end }}{{ end }}
+  </ul>
+</details>

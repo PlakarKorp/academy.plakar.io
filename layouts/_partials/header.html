@@ -1,0 +1,30 @@
+{{- $logoLight := resources.Get "img/logos/plakar-logo-dark.svg" }}
+{{- $logoDark := resources.Get "img/logos/logo-outline-white.svg" }}
+{{- $here := .RelPermalink }}
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="{{ "/" | relLangURL }}">
+      <span class="brand-logo brand-logo--light" aria-hidden="true">{{ $logoLight.Content | safeHTML }}</span>
+      <span class="brand-logo brand-logo--dark" aria-hidden="true">{{ $logoDark.Content | safeHTML }}</span>
+      <span class="brand-sep" aria-hidden="true"></span>
+      <span class="brand-text">Academy</span>
+      <span class="visually-hidden">Plakar Academy</span>
+    </a>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      {{- range slice (slice "courses" "nav_courses") (slice "learn" "nav_learn") (slice "teach" "nav_teach") (slice "institutions" "nav_institutions") (slice "curriculum" "nav_curriculum") (slice "educators" "nav_educators") }}
+      {{- $href := printf "/%s/" (index . 0) | relLangURL }}
+      <a href="{{ $href }}"{{ if hasPrefix $here $href }} aria-current="page"{{ end }}>{{ T (index . 1) }}</a>
+      {{- end }}
+    </nav>
+    <div class="header-tools">
+      {{ partial "lang-switch.html" . }}
+      <button class="tool-btn theme-toggle" type="button" data-theme-toggle aria-label="{{ T "theme_toggle" }}">
+        <span class="icon-moon">{{ partial "icon.html" "moon-line" }}</span>
+        <span class="icon-sun">{{ partial "icon.html" "sun-line" }}</span>
+      </button>
+      <button class="tool-btn menu-toggle" type="button" data-menu-toggle aria-controls="site-nav" aria-expanded="false" aria-label="{{ T "menu" }}">
+        {{ partial "icon.html" "menu-line" }}
+      </button>
+    </div>
+  </div>
+</header>

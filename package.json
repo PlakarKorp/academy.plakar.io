@@ -1,0 +1,16 @@
+{
+  "name": "academy.plakar.io",
+  "private": true,
+  "scripts": {
+    "predev": "node scripts/check-hugo-version.mjs && python3 scripts/build-fallback.py",
+    "dev": "hugo server",
+    "prebuild": "node scripts/check-hugo-version.mjs && python3 scripts/build-fallback.py",
+    "build": "hugo --gc --minify",
+    "check": "npm run prebuild && hugo --gc --quiet -d .build/check && node scripts/check-links.mjs .build/check",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "prettier": "3.9.6"
+  }
+}

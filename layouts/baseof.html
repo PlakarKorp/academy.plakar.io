@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="{{ site.Language.Locale }}" dir="{{ or site.Language.Direction "ltr" }}">
+<head>
+  {{- partial "head.html" . }}
+</head>
+<body
+  data-t-copy="{{ T "copy" }}"
+  data-t-copied="{{ T "copied" }}"
+  data-t-completed="{{ T "completed" }}"
+  data-t-mark-complete="{{ T "mark_complete" }}"
+  data-t-correct="{{ T "correct" }}"
+  data-t-incorrect="{{ T "incorrect" }}"
+  data-t-continue="{{ T "continue_course" }}">
+  <a class="skip-link" href="#main">{{ T "skip" }}</a>
+  {{ partial "header.html" . }}
+  <main id="main">
+    {{ block "main" . }}{{ end }}
+  </main>
+  {{ partial "footer.html" . }}
+  {{ $js := resources.Get "js/academy.js" | js.Build (dict "minify" true "target" "es2018") | fingerprint }}
+  <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+</body>
+</html>

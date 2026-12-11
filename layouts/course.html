@@ -1,0 +1,61 @@
+{{ define "main" }}
+{{- $d := partial "course-data.html" . }}
+{{- $v := $d.version }}
+{{- $first := index $d.lessons 0 }}
+<div class="page-head">
+  <div class="wrap">
+    {{ partial "breadcrumbs.html" . }}
+    <h1>{{ .Title }}</h1>
+    <p class="lead">{{ $v.Params.summary }}</p>
+  </div>
+</div>
+<div class="wrap course-layout" data-course="{{ $d.key }}">
+  <div>
+    {{ partial "fallback-banner.html" $v }}
+    <section class="prose">
+      <h2>{{ T "objectives" }}</h2>
+      <ul>{{ range $v.Params.objectives }}<li>{{ . | markdownify }}</li>{{ end }}</ul>
+      <h2>{{ T "prerequisites" }}</h2>
+      <ul>{{ range $v.Params.prerequisites }}<li>{{ . | markdownify }}</li>{{ end }}</ul>
+      <h2>{{ T "skills" }}</h2>
+      <ul class="tag-list">{{ range $v.Params.skills }}<li class="badge">{{ . }}</li>{{ end }}</ul>
+    </section>
+    <section style="margin-top:40px">
+      <h2>{{ T "lessons" }}</h2>
+      <ol class="lesson-list">
+        {{- range $i, $l := $d.lessons }}
+        <li data-lesson="{{ index $d.slugs $i }}">
+          <a href="{{ .RelPermalink }}">
+            <span class="lesson-num" aria-hidden="true">{{ add $i 1 }}</span>
+            <span class="lesson-title">{{ .Title }}<span class="lesson-sub">{{ .Params.summary }}</span></span>
+            <span class="lesson-time">{{ T "minutes" (dict "Count" .Params.duration_minutes) }}</span>
+          </a>
+        </li>
+        {{- end }}
+      </ol>
+      {{ range $d.refs }}<p style="margin-top:16px"><a href="{{ .RelPermalink }}">{{ partial "icon.html" "file-text-line" }} {{ .Title }}</a></p>{{ end }}
+    </section>
+    <section class="prose" style="margin-top:40px">
+      {{ $v.Content }}
+    </section>
+  </div>
+  <aside class="facts card" aria-label="{{ .Title }}">
+    <div data-progress="{{ $d.key }}" data-total="{{ len $d.lessons }}" data-slugs="{{ delimit $d.slugs " " }}">
+      <div class="progress-label"><span>{{ T "progress" }}</span><span data-progress-count>0 / {{ len $d.lessons }}</span></div>
+      <div class="progress"><span></span></div>
+    </div>
+    <a class="btn btn-primary" data-continue="{{ $d.key }}" href="{{ $first.RelPermalink }}"><span data-label>{{ T "start_course" }}</span> {{ partial "icon.html" "arrow-right-line" }}</a>
+    {{ with site.GetPage (printf "/teach/%s/%s" (path.Base (strings.TrimSuffix "/" $d.root.File.Dir)) (path.Base (strings.TrimSuffix "/" $v.File.Dir))) }}
+    <a class="btn btn-secondary" href="{{ .RelPermalink }}">{{ partial "icon.html" "team-line" }} {{ T "teaching_guide" }}</a>
+    {{ end }}
+    <hr style="border:none;border-top:1px solid var(--line);margin:24px 0">
+    {{ partial "course-facts.html" $v }}
+    <p class="small-note">{{ T "progress_local" }}</p>
+    <div class="progress-tools">
+      <button class="link-btn" type="button" data-progress-export="{{ $d.key }}">{{ T "export_progress" }}</button>
+      <button class="link-btn" type="button" data-progress-import="{{ $d.key }}">{{ T "import_progress" }}</button>
+      <button class="link-btn" type="button" data-progress-reset="{{ $d.key }}" data-confirm="{{ T "reset_progress" }}?">{{ T "reset_progress" }}</button>
+    </div>
+  </aside>
+</div>
+{{ end }}
