@@ -1,5 +1,5 @@
 ---
-source_hash: "b3cdfcc171d2fc46d2761dca7ed9de2aa97adcdf62f20437531de4b78adc4326"
+source_hash: "39e61e383753d983739722dae8a809b90c1a9302c10678d2ff472b7163a9873f"
 title: "Empezar a aprender"
 summary: "Aprende protección de datos practicándola, en tu propio equipo y a tu propio ritmo."
 ---
@@ -12,7 +12,7 @@ Cada curso es una secuencia de lecciones cortas. Una lección empieza explicando
 
 - Un equipo con Linux o macOS, o con Windows y WSL o una máquina virtual.
 - Soltura con una terminal: moverte entre directorios, ejecutar comandos, editar un archivo.
-- Unas 6 a 8 horas para el curso principal, repartidas como quieras.
+- Unas 8 horas para el curso principal, repartidas como quieras.
 
 Todo ocurre en un directorio de prácticas que se crea en la primera lección. Nunca tocas datos reales.
 

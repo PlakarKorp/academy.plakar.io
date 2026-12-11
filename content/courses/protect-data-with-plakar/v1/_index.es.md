@@ -1,5 +1,5 @@
 ---
-source_hash: "ac6c8dc6400735a943c153b7234d0b6cab2bf809b53c7275d24733e099f2830d"
+source_hash: "708ac0a2ad806867aecfc6b984a6136ceba98479240785959b855dc070eeb72e"
 title: "Protege tus datos con Plakar"
 layout: "course-version"
 summary: "Copia de seguridad, restauración, integridad, retención y programación de tareas, practicadas de principio a fin en tu propia máquina."
@@ -15,13 +15,13 @@ version: "1.0.0"
 status: "published"
 ---
 
-Diez módulos te llevan desde la instalación de Plakar hasta copias de seguridad programadas, verificadas, en varias copias y con una política de retención. Cada módulo consta de una breve explicación, un recorrido guiado y después ejercicios. Los docentes obtienen las soluciones detalladas a través del Programa para docentes.
+Diez módulos y un proyecto final te llevan desde la instalación de Plakar hasta copias de seguridad programadas, verificadas, en varias copias y con una política de retención. Cada módulo consta de una breve explicación, un recorrido guiado y después ejercicios. Los docentes obtienen las soluciones detalladas a través del Programa para docentes.
 
 **Público.** Soltura con un shell Unix. No se necesitan conocimientos previos de Plakar ni de herramientas de copia de seguridad.
 
 **Versión.** Plakar Community v1.1.8 (la versión estable actual). Los comandos y las opciones siguen las páginas de manual de la v1.1.8; ejecuta `plakar help <command>` para comprobarlos en tu instalación.
 
-**Duración.** Unas 4 horas para los módulos 1–8, más 1–2 horas para el proyecto final.
+**Duración.** Unas 6 horas y media para los diez módulos (de 30 a 50 minutos cada uno), más 1–2 horas para el proyecto final.
 
 ## Convenciones
 

@@ -1,5 +1,5 @@
 ---
-source_hash: "b3cdfcc171d2fc46d2761dca7ed9de2aa97adcdf62f20437531de4b78adc4326"
+source_hash: "39e61e383753d983739722dae8a809b90c1a9302c10678d2ff472b7163a9873f"
 title: "Commencer à apprendre"
 summary: "Apprenez la protection des données en pratiquant, sur votre propre machine, à votre rythme."
 ---
@@ -12,7 +12,7 @@ Chaque cours est une suite de leçons courtes. Une leçon commence par **l'enjeu
 
 - Un ordinateur sous Linux ou macOS, ou sous Windows avec WSL ou une machine virtuelle.
 - Être à l'aise avec un terminal : se déplacer entre les répertoires, lancer des commandes, modifier un fichier.
-- Environ 6 à 8 heures pour le cours phare, à répartir comme vous le souhaitez.
+- Environ 8 heures pour le cours phare, à répartir comme vous le souhaitez.
 
 Tout se passe dans un répertoire de TP créé lors de la première leçon. Vous ne touchez jamais à de vraies données.
 

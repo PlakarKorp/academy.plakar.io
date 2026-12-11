@@ -14,13 +14,13 @@ version: "1.0.0"
 status: "published"
 ---
 
-Ten modules take you from installing Plakar to running scheduled, verified, multi-copy backups with a retention policy. Each module is a short explanation, a worked walkthrough, then exercises. Teachers get worked solutions through the Educator Program.
+Ten modules and a capstone project take you from installing Plakar to running scheduled, verified, multi-copy backups with a retention policy. Each module is a short explanation, a worked walkthrough, then exercises. Teachers get worked solutions through the Educator Program.
 
 **Audience.** Comfortable with a Unix shell. No prior Plakar or backup-tool knowledge needed.
 
 **Version.** Plakar Community v1.1.8 (the current stable release). Commands and flags follow the v1.1.8 manual pages; run `plakar help <command>` to check them on your install.
 
-**Time.** About 4 hours for modules 1–8, plus 1–2 hours for the capstone.
+**Time.** About 6½ hours for the ten modules (30 to 50 minutes each), plus 1–2 hours for the capstone.
 
 ## Conventions
 
