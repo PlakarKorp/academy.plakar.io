@@ -55,9 +55,3 @@ Interface strings live in `i18n/<lang>.yaml`.
 Worked solutions use the exercise ids (`v1/05-integrity/e2`) and live in the
 private `academy-instructor` repository. Never add a solution to this
 repository: everything here is published.
-
-## Curriculum mappings
-
-`data/curriculum.yaml` lists countries and qualifications with
-`status: not-mapped`. A mapping becomes `verified` only with an official
-reference, a reviewer who teaches the qualification, and a date.

@@ -1,5 +1,5 @@
 ---
-source_hash: "aa0bf589f7a84374f45ed4c744e4d8cb5b0918548a24be997f83165db91e7cc6"
+source_hash: "d610a2a88a2292355fba7cafc53923b9b456dd93d4e264a5f426f1d3d6cbb7da"
 title: "Para instituciones"
 summary: "Enseñanza abierta y sin licencias de la protección de datos para escuelas, universidades, centros de formación profesional y organismos nacionales de educación."
 ---
@@ -11,7 +11,6 @@ Los cursos de la Academy no son un programa aparte. Están diseñados para integ
 ## Adaptación a tu sistema educativo
 
 - **Idioma.** La interfaz y los cursos están disponibles en inglés, francés y español, y la arquitectura facilita añadir idiomas. Un curso en español sirve por igual para México, España y otros países hispanohablantes.
-- **Marco.** Las correspondencias con las titulaciones nacionales se mantienen aparte de los cursos, por país. Consulta [Correspondencia con los planes de estudio](../curriculum/). Solo publicamos una correspondencia una vez contrastada con los documentos oficiales del plan de estudios.
 - **Contenido.** Los docentes pueden recortar, reordenar, traducir o ampliar el material según su licencia.
 
 ## Licencias y redistribución
@@ -49,4 +48,4 @@ Cada curso tiene una [guía docente](../teach/) pública con planes de clase, du
 
 ## Contacto
 
-Para hablar de una prueba piloto, una colaboración o una correspondencia con un plan de estudios, escribe a [{{< param contact >}}](mailto:{{< param contact >}}).
+Para hablar de una prueba piloto o una colaboración, escribe a [{{< param contact >}}](mailto:{{< param contact >}}).

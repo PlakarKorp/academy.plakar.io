@@ -32,7 +32,6 @@ Requires Hugo extended at the version in `.hugo-version`, Node.js (see
 | `content/courses/<course>/`   | Course card; one directory per course version (`v1/`)       |
 | `content/teach/<course>/<v>/` | Teaching guide for a course version                         |
 | `content/<page>/`             | Audience and information pages                              |
-| `data/curriculum.yaml`        | Countries, qualifications and mapping status                |
 | `i18n/`                       | Interface strings, one file per language                    |
 | `layouts/`                    | Templates; `_partials/validate.html` holds the content schema |
 | `assets/`                     | CSS (tokens vendored from plakar.io), JS, icons, images     |

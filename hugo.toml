@@ -79,6 +79,3 @@ timeZone = "UTC"
   [[module.mounts]]
     source = "i18n"
     target = "i18n"
-  [[module.mounts]]
-    source = "data"
-    target = "data"

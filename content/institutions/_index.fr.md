@@ -1,5 +1,5 @@
 ---
-source_hash: "aa0bf589f7a84374f45ed4c744e4d8cb5b0918548a24be997f83165db91e7cc6"
+source_hash: "d610a2a88a2292355fba7cafc53923b9b456dd93d4e264a5f426f1d3d6cbb7da"
 title: "Pour les établissements"
 summary: "Un enseignement ouvert et sans licence de la protection des données pour les écoles, les universités, les organismes de formation professionnelle et les autorités éducatives nationales."
 ---
@@ -11,7 +11,6 @@ Les cours de l'Academy ne sont pas une formation à part. Ils sont conçus pour 
 ## S'adapter à votre système éducatif
 
 - **Langue.** L'interface et les cours sont disponibles en anglais, en français et en espagnol, et l'architecture facilite l'ajout de langues. Un cours en espagnol sert aussi bien le Mexique, l'Espagne que les autres pays hispanophones.
-- **Cadre.** Les correspondances avec les diplômes nationaux sont tenues séparément des cours, pays par pays. Voir [Correspondance avec les référentiels](../curriculum/). Nous ne publions une correspondance qu'une fois vérifiée au regard des documents officiels du référentiel.
 - **Contenu.** Les enseignants peuvent couper, réorganiser, traduire ou compléter le contenu dans le cadre de sa licence.
 
 ## Licences et redistribution
@@ -49,4 +48,4 @@ Chaque cours dispose d'un [guide de l'enseignant](../teach/) public avec plans d
 
 ## Contact
 
-Pour discuter d'un pilote, d'un partenariat ou d'une correspondance avec un référentiel, écrivez à [{{< param contact >}}](mailto:{{< param contact >}}).
+Pour discuter d'un pilote ou d'un partenariat, écrivez à [{{< param contact >}}](mailto:{{< param contact >}}).

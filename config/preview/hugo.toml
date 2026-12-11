@@ -1,4 +1,4 @@
 # Preview build for hosting under an arbitrary path: every link is relative.
 relativeURLs = true
 [params]
-  claudeSearch = "Plakar Academy preview: a free educational website teaching backup, restore and data resilience with the Plakar open-source tool. Browse a course catalog, follow hands-on lessons with exercises and knowledge checks, and read teacher, institution and curriculum pages. Looks like an open courseware or academy site in indigo and orange with a chipmunk mascot, in four languages."
+  claudeSearch = "Plakar Academy preview: a free educational website teaching backup, restore and data resilience with the Plakar open-source tool. Browse a course catalog, follow hands-on lessons with exercises and knowledge checks, and read teacher and institution pages. Looks like an open courseware or academy site in indigo and orange with a chipmunk mascot, in three languages."

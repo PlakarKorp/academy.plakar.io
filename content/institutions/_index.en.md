@@ -10,7 +10,6 @@ Academy courses are not a separate programme. They are designed to slot into mod
 ## Adapting to your educational system
 
 - **Language.** The interface and the courses are available in English, French and Spanish, and the architecture makes adding languages straightforward. A Spanish course serves Mexico, Spain and other Spanish-speaking countries alike.
-- **Framework.** Mappings to national qualifications are kept separately from the courses, per country. See [Curriculum alignment](../curriculum/). We publish a mapping only once it has been checked against the official curriculum documents.
 - **Content.** Teachers may cut, reorder, translate or extend the material under its licence.
 
 ## Licensing and redistribution
@@ -48,4 +47,4 @@ Each course has a public [teaching guide](../teach/) with lesson plans, duration
 
 ## Contact
 
-To discuss a pilot, a partnership or a curriculum mapping, write to [{{< param contact >}}](mailto:{{< param contact >}}).
+To discuss a pilot or a partnership, write to [{{< param contact >}}](mailto:{{< param contact >}}).
