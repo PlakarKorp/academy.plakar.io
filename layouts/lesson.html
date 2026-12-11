@@ -119,6 +119,8 @@
     </nav>
     {{ end }}
 
+    {{ partial "join.html" . }}
+
     <div class="page-tools">
       <a href="{{ site.Params.repo }}/edit/main/content/{{ .File.Path }}">{{ partial "icon.html" "github-fill" }} {{ T "edit_page" }}</a>
       <a href="{{ site.Params.repo }}/issues/new?title={{ printf "Course issue: %s" .Title | urlquery }}&body={{ printf "Page: %s\n\nWhat is wrong:\n" .Permalink | urlquery }}">{{ partial "icon.html" "alert-line" }} {{ T "report_problem" }}</a>

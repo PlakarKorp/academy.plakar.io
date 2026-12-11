@@ -1325,6 +1325,24 @@ html.dark .theme-toggle .icon-sun {
   border-inline-start: 4px solid var(--warm);
 }
 
+.panel-join {
+  margin-inline: auto;
+}
+
+.panel ul.join-links {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+}
+
+.join-links a {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+}
+
 .fallback-banner {
   max-width: var(--prose);
   display: flex;
