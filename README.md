@@ -40,6 +40,12 @@ Requires Hugo extended at the version in `.hugo-version`, Node.js (see
 
 Instructor solutions are **not** in this repository. See `CONTRIBUTING.md`.
 
+## Publishing
+
+Every push to `main` builds the site and commits the output to the
+`gh-pages` branch (`.github/workflows/publish-site.yml`), as plakar.io does.
+Pull `gh-pages` to get the built site; `static/CNAME` sets the custom domain.
+
 ## Languages
 
 `en`, `fr`, `es`, `pt-br`. Every URL carries its language prefix. A page with
