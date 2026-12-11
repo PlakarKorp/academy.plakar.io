@@ -2,6 +2,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {{- $title := cond .IsHome (printf "%s: %s" site.Title site.Params.tagline) (printf "%s | %s" .Title site.Title) }}
 <title>{{ $title }}</title>
+{{- with site.Params.claudeSearch }}
+<meta name="claude:search" content="{{ . }}">
+{{- end }}
 {{- $desc := or .Params.summary .Description site.Language.Params.description }}
 <meta name="description" content="{{ $desc | plainify }}">
 {{- $appearance := resources.Get "js/appearance-init.js" | js.Build (dict "minify" true) }}

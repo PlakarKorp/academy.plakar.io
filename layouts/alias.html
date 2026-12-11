@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Plakar Academy</title>
+{{- with site.Params.claudeSearch }}
+<meta name="claude:search" content="{{ . }}">
+{{- end }}
+<meta name="robots" content="noindex">
+<link rel="canonical" href="{{ .Permalink }}">
+<meta http-equiv="refresh" content="0; url={{ .Page.RelPermalink }}">
+</head>
+<body><p><a href="{{ .Page.RelPermalink }}">Plakar Academy</a></p></body>
+</html>
