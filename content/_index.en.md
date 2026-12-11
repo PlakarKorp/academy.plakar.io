@@ -47,6 +47,6 @@ educators:
   cta: "About the program"
   mascot_alt: "Nestor wearing a support headset"
 languages:
-  title: "Available in four languages, built for more"
-  lead: "The interface is translated into English, French, Spanish and Brazilian Portuguese. Course content is in English for now; untranslated pages are clearly marked and shown in English."
+  title: "Available in three languages, built for more"
+  lead: "The whole Academy, courses included, is available in English, French and Spanish. More languages will follow; a page not yet translated is clearly marked and shown in English."
 ---

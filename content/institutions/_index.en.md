@@ -9,7 +9,7 @@ Academy courses are not a separate programme. They are designed to slot into mod
 
 ## Adapting to your educational system
 
-- **Language.** The interface is available in English, French, Spanish and Brazilian Portuguese, and the architecture makes adding languages straightforward. A Spanish course serves Mexico, Spain and other Spanish-speaking countries alike.
+- **Language.** The interface and the courses are available in English, French and Spanish, and the architecture makes adding languages straightforward. A Spanish course serves Mexico, Spain and other Spanish-speaking countries alike.
 - **Framework.** Mappings to national qualifications are kept separately from the courses, per country. See [Curriculum alignment](../curriculum/). We publish a mapping only once it has been checked against the official curriculum documents.
 - **Content.** Teachers may cut, reorder, translate or extend the material under its licence.
 
