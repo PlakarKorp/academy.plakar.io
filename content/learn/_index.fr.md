@@ -1,5 +1,5 @@
 ---
-source_hash: "39e61e383753d983739722dae8a809b90c1a9302c10678d2ff472b7163a9873f"
+source_hash: "0d0f9454b3c0a7466f847532e0151d5c0ed4abebb4081a74175b08f7b40ac5a4"
 title: "Commencer à apprendre"
 summary: "Apprenez la protection des données en pratiquant, sur votre propre machine, à votre rythme."
 ---
@@ -26,4 +26,4 @@ Commencez par [Protéger ses données avec Plakar](../courses/protect-data-with-
 
 ## Obtenir de l'aide
 
-Posez vos questions sur le [site de la communauté Plakar](https://community.plakar.io), où les apprenants et l'équipe Plakar répondent. Si une leçon est fausse ou peu claire, utilisez **Signaler un problème** en bas de la page.
+Posez vos questions dans la [section d'assistance du site de la communauté Plakar](https://community.plakar.io/support), où les apprenants et l'équipe Plakar répondent. Si une leçon est fausse ou peu claire, utilisez **Signaler un problème** en bas de la page.

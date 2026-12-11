@@ -25,4 +25,4 @@ Begin with [Protect data with Plakar](../courses/protect-data-with-plakar/). It 
 
 ## Getting help
 
-Ask questions on the [Plakar community website](https://community.plakar.io), where learners and the Plakar team answer. If a lesson is wrong or unclear, use **Report a problem** at the bottom of the page.
+Ask questions in the [support section of the Plakar community website](https://community.plakar.io/support), where learners and the Plakar team answer. If a lesson is wrong or unclear, use **Report a problem** at the bottom of the page.
