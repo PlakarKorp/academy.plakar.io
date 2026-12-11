@@ -1,5 +1,5 @@
 ---
-source_hash: "b1591ae5f7eb8dacb9fac319a2a468cebc678bfe4b9a75a09e36010e6da7967c"
+source_hash: "544b1f1a1a711b2775646920181d2bcb152f7c588e596437408207894b7bd1c4"
 title: "Planifiez-le"
 layout: "lesson"
 weight: 9
@@ -11,7 +11,7 @@ objectives: ["Écrire un script de tâche de sauvegarde", "Le planifier avec sys
 why: "Les sauvegardes qui dépendent de la mémoire de quelqu'un finissent par ne plus être faites. Une planification en fait une routine ; signaler les échecs garantit que quelqu'un remarque quand la routine se casse. Un minuteur qui rattrape les exécutions manquées couvre l'ordinateur portable qui était fermé à 2 h du matin."
 expected_outcome: "Deux exécutions planifiées apparaissent dans le journal, et chacune ajoute un instantané `nightly` aux deux dépôts."
 check: [{"q": "Que fait `Persistent=true` dans un minuteur systemd ?", "options": ["Maintient le service en marche", "Exécute une tâche manquée au démarrage suivant", "Conserve les journaux pour toujours", "Réessaie en cas d'échec"], "answer": 1, "explain": "Si la machine était éteinte à l'heure prévue, la tâche s'exécute dès qu'elle redémarre."}, {"q": "Pourquoi commencer le script de la tâche par `set -e` ?", "options": ["Pour la rapidité", "Le premier échec arrête le script et son code de sortie remonte au planificateur", "Cela active le chiffrement", "Cela masque les erreurs"], "answer": 1, "explain": "Sans cela, une sauvegarde en échec suivie d'une commande réussie signale un succès."}, {"q": "Pourquoi la vérification complète est-elle dans une tâche hebdomadaire et non dans la tâche nocturne ?", "options": ["Elle nécessite les droits root", "Elle lit toutes les données et elle est lente ; un rythme quotidien n'est pas nécessaire", "Elle ne peut pas s'exécuter la nuit", "Elle supprime des instantanés"], "answer": 1, "explain": "Les vérifications coûteuses et la maintenance s'exécutent chaque semaine ; la tâche nocturne reste courte."}]
-troubleshoot: ["Le minuteur utilisateur ne s'exécute pas quand vous êtes déconnecté : `loginctl enable-linger $USER`.", "`plakar` introuvable dans l'unité : systemd utilise un `PATH` minimal ; utilisez le chemin absolu.", "La tâche attend une phrase secrète : le dépôt a besoin de `passphrase_cmd` (leçon 6)."]
+troubleshoot: ["Le minuteur utilisateur ne s'exécute pas quand vous êtes déconnecté : `loginctl enable-linger $USER`.", "`plakar` introuvable dans l'unité : systemd utilise un `PATH` minimal ; utilisez le chemin absolu.", "La tâche attend une phrase secrète : le dépôt a besoin de `passphrase_cmd` (module 6)."]
 ---
 
 Prérequis : le dépôt se déverrouille sans demander de phrase secrète (`passphrase_cmd`, module 6). Une tâche planifiée ne peut pas taper de phrase secrète.
