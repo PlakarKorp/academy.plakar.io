@@ -48,7 +48,7 @@ Pull `gh-pages` to get the built site; `static/CNAME` sets the custom domain.
 
 ## Languages
 
-`en`, `fr`, `es`, `pt-br`. Every URL carries its language prefix. A page with
+`en`, `fr`, `es`. Every URL carries its language prefix. A page with
 no translation is built from the English file, marked `fallback: true`: it
 shows a notice, is `noindex`, points its canonical link at the English page,
 and is left out of hreflang and the sitemap.

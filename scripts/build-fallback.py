@@ -16,7 +16,7 @@ import shutil
 import sys
 from pathlib import Path
 
-LANGS = ["fr", "es", "pt-br"]
+LANGS = ["fr", "es"]
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
 OUT = ROOT / ".build" / "fallback"
