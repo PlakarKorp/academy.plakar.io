@@ -1,5 +1,5 @@
 ---
-source_hash: "10ade2580e33ae647c6eda600dd21a2569e1c81d3542c395e2faace3a669f138"
+source_hash: "75759827e237944a03336ade61ac0bf2b2fa52185c8c3b44b20178f62db944f0"
 title: "Commencer à apprendre"
 summary: "Apprenez la protection des données en pratiquant, sur votre propre machine, à votre rythme."
 ---
@@ -38,7 +38,7 @@ La progression est enregistrée uniquement dans votre navigateur. Il n'y a pas d
 
 ## Par où commencer
 
-Commencez par [Les fondamentaux de la sauvegarde et de la restauration](../courses/protect-data-with-plakar/). Il enseigne la sauvegarde, la restauration, l'intégrité et la rétention depuis le début, et ne suppose aucune expérience préalable des outils de sauvegarde.
+Commencez par [Les fondamentaux de la sauvegarde et de la restauration](../courses/backup-and-recovery-fundamentals-with-plakar/). Il enseigne la sauvegarde, la restauration, l'intégrité et la rétention depuis le début, et ne suppose aucune expérience préalable des outils de sauvegarde.
 
 ## Obtenir de l'aide
 
