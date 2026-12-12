@@ -7,7 +7,7 @@ The Academy's courses are written for classrooms, and they work just as well alo
 
 ## A suggested path
 
-| If you want to | Do these lessons of *Protect data with Plakar* |
+| If you want to | Do these lessons of *Backup and recovery fundamentals* |
 | --- | --- |
 | Get a working setup today | 1, 2, 3, 6, 9 |
 | Prove your backups actually work | 3, 5 and the capstone's recovery drill |

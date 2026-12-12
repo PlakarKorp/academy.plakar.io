@@ -1,8 +1,24 @@
 ---
-source_hash: "0d0f9454b3c0a7466f847532e0151d5c0ed4abebb4081a74175b08f7b40ac5a4"
+source_hash: "75759827e237944a03336ade61ac0bf2b2fa52185c8c3b44b20178f62db944f0"
 title: "Empezar a aprender"
 summary: "Aprende protección de datos practicándola, en tu propio equipo y a tu propio ritmo."
 ---
+
+## Por qué estas competencias importan hoy
+
+Toda organización depende de sus datos: fichas de clientes, contabilidad, código fuente, fotos. Cuando esos datos se pierden, el trabajo se detiene, a veces durante días, a veces para siempre. Y los datos se pierden más a menudo de lo que parece, por motivos muy corrientes:
+
+- **Errores.** Alguien borra la carpeta equivocada, un script sobrescribe un archivo, una herramienta automática o un asistente de IA ejecuta un comando que no debía.
+- **Ataques.** Un ransomware bloquea los archivos y exige un pago. Los atacantes suelen destruir primero las copias de seguridad, para que la víctima no tenga a qué recurrir.
+- **Averías.** Los discos fallan, roban portátiles, los archivos se dañan sin que nadie se dé cuenta.
+
+Una copia de seguridad es lo que permite recuperarse. Pero una copia solo cuenta si sabes que funciona: se guarda lejos del original, no está dañada y ya has restaurado a partir de ella. Estos cursos te enseñan a conseguirlo. Las empresas necesitan personas que sepan hacerlo, y en Europa la ley obliga ahora a muchas de ellas a prepararse para ello.
+
+## Competencias para cualquier herramienta de copia de seguridad, practicadas con Plakar
+
+Lo que aprendes aquí sirve con cualquier herramienta de copia de seguridad: guardar una copia en otro lugar, comprobar que no está dañada, decidir cuánto tiempo conservarla y practicar cómo recuperar tus archivos. Para practicar hace falta una herramienta real. Estos cursos usan Plakar.
+
+Plakar es código abierto: su código es público y cualquiera puede usarlo gratis. Su licencia, llamada ISC, es una de las más sencillas que existen. Puedes instalar Plakar en tantos equipos como quieras, en casa o en el aula, ver cómo funciona y compartirlo, sin cuenta y sin pagar nada. Por eso encaja tan bien en un curso. Las competencias son tuyas, uses la herramienta que uses después en el trabajo.
 
 ## Cómo funciona un curso
 
@@ -22,7 +38,7 @@ El progreso se guarda solo en tu navegador. No hay cuenta y no se envía nada a 
 
 ## Por dónde empezar
 
-Empieza por [Protege tus datos con Plakar](../courses/protect-data-with-plakar/). No supone ninguna experiencia previa con herramientas de copia de seguridad.
+Empieza por [Fundamentos de copia de seguridad y recuperación](../courses/backup-and-recovery-fundamentals-with-plakar/). Enseña copia de seguridad, restauración, integridad y retención desde cero, y no supone ninguna experiencia previa con herramientas de copia de seguridad.
 
 ## Obtener ayuda
 

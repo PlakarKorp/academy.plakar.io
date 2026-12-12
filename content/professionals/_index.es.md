@@ -1,5 +1,5 @@
 ---
-source_hash: "1eaed852b4f0cab3a32d1f175d8ad2e01e89aa3cc140177f2313ce12f2c5134c"
+source_hash: "6df8f0e2b7637e6988ed0d35826f891944eee783521be21e924c250005b43fed"
 title: "Para profesionales"
 summary: "Habilidades prácticas de copia de seguridad y recuperación ante desastres, a tu ritmo y sin registro."
 ---
@@ -8,7 +8,7 @@ Los cursos de la Academy están escritos para el aula, y funcionan igual de bien
 
 ## Un itinerario sugerido
 
-| Si quieres | Haz estas lecciones de *Protege tus datos con Plakar* |
+| Si quieres | Haz estas lecciones de *Fundamentos de copia de seguridad y recuperación* |
 | --- | --- |
 | Tener una configuración funcional hoy | 1, 2, 3, 6, 9 |
 | Demostrar que tus copias de seguridad funcionan de verdad | 3, 5 y el simulacro de recuperación del proyecto final |
