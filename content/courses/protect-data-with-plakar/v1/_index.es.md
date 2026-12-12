@@ -1,8 +1,8 @@
 ---
-source_hash: "708ac0a2ad806867aecfc6b984a6136ceba98479240785959b855dc070eeb72e"
-title: "Protege tus datos con Plakar"
+source_hash: "f89a2482a54426c4802a39bba82adab8d6c5244ca8193788324c5bc606647012"
+title: "Fundamentos de copia de seguridad y recuperación"
 layout: "course-version"
-summary: "Copia de seguridad, restauración, integridad, retención y programación de tareas, practicadas de principio a fin en tu propia máquina."
+summary: "Copia de seguridad, restauración, integridad, retención y programación de tareas, practicadas de principio a fin con Plakar, una herramienta de copia de seguridad de código abierto, en tu propia máquina."
 level: "beginner"
 duration_hours: 8
 prerequisites: ["Soltura con un shell Unix: archivos, directorios, variables de entorno"]

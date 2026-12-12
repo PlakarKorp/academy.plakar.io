@@ -1,7 +1,7 @@
 ---
-title: "Protect data with Plakar"
+title: "Backup and recovery fundamentals"
 layout: "course-version"
-summary: "Backup, restore, integrity, retention and scheduling, practised end to end on your own machine."
+summary: "Backup, restore, integrity, retention and scheduling, practised end to end with Plakar, an open-source backup tool, on your own machine."
 level: "beginner"
 duration_hours: 8
 prerequisites: ["Comfortable with a Unix shell: files, directories, environment variables"]

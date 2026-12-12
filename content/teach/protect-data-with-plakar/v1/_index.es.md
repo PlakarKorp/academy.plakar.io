@@ -1,6 +1,6 @@
 ---
-source_hash: "a0fe7453990a42ed4b1560eafd9d01d29afb409ba7ab6cda2c25dc9b2f1c0aa1"
-title: "Guía docente: Protege tus datos con Plakar"
+source_hash: "8603fb3a3a9e2add22f5065a4577bd9edaf422ec969f7eebb6b9f16d677e5f13"
+title: "Guía docente: Fundamentos de copia de seguridad y recuperación"
 layout: "teaching-guide"
 course: "/courses/protect-data-with-plakar"
 version: "v1"

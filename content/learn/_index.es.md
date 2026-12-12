@@ -1,5 +1,5 @@
 ---
-source_hash: "1772b2107ffcc733228fed45d53ce826273c13b63fbb0b7323ad2845dc3a34bd"
+source_hash: "10ade2580e33ae647c6eda600dd21a2569e1c81d3542c395e2faace3a669f138"
 title: "Empezar a aprender"
 summary: "Aprende protección de datos practicándola, en tu propio equipo y a tu propio ritmo."
 ---
@@ -38,7 +38,7 @@ El progreso se guarda solo en tu navegador. No hay cuenta y no se envía nada a 
 
 ## Por dónde empezar
 
-Empieza por [Protege tus datos con Plakar](../courses/protect-data-with-plakar/). Enseña copia de seguridad, restauración, integridad y retención desde cero, y no supone ninguna experiencia previa con herramientas de copia de seguridad.
+Empieza por [Fundamentos de copia de seguridad y recuperación](../courses/protect-data-with-plakar/). Enseña copia de seguridad, restauración, integridad y retención desde cero, y no supone ninguna experiencia previa con herramientas de copia de seguridad.
 
 ## Obtener ayuda
 

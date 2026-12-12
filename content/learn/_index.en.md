@@ -37,7 +37,7 @@ Progress is saved in your browser only. There is no account and nothing is sent 
 
 ## Where to start
 
-Begin with [Protect data with Plakar](../courses/protect-data-with-plakar/). It teaches backup, restore, integrity and retention from scratch, and assumes no previous experience with backup tools.
+Begin with [Backup and recovery fundamentals](../courses/protect-data-with-plakar/). It teaches backup, restore, integrity and retention from scratch, and assumes no previous experience with backup tools.
 
 ## Getting help
 

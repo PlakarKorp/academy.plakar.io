@@ -1,5 +1,5 @@
 ---
-source_hash: "1eaed852b4f0cab3a32d1f175d8ad2e01e89aa3cc140177f2313ce12f2c5134c"
+source_hash: "6df8f0e2b7637e6988ed0d35826f891944eee783521be21e924c250005b43fed"
 title: "Pour les professionnels"
 summary: "Des compétences pratiques en sauvegarde et en reprise après sinistre, à votre rythme, sans inscription."
 ---
@@ -8,7 +8,7 @@ Les cours de l'Academy sont écrits pour la classe, et ils fonctionnent tout aus
 
 ## Un parcours suggéré
 
-| Si vous voulez | Suivez ces leçons de *Protéger ses données avec Plakar* |
+| Si vous voulez | Suivez ces leçons de *Les fondamentaux de la sauvegarde et de la restauration* |
 | --- | --- |
 | Avoir une configuration qui fonctionne dès aujourd'hui | 1, 2, 3, 6, 9 |
 | Prouver que vos sauvegardes fonctionnent vraiment | 3, 5 et l'exercice de reprise du projet final |

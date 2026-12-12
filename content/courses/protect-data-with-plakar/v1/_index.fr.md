@@ -1,8 +1,8 @@
 ---
-source_hash: "708ac0a2ad806867aecfc6b984a6136ceba98479240785959b855dc070eeb72e"
-title: "Protéger ses données avec Plakar"
+source_hash: "f89a2482a54426c4802a39bba82adab8d6c5244ca8193788324c5bc606647012"
+title: "Les fondamentaux de la sauvegarde et de la restauration"
 layout: "course-version"
-summary: "Sauvegarde, restauration, intégrité, rétention et planification, pratiquées de bout en bout sur votre propre machine."
+summary: "Sauvegarde, restauration, intégrité, rétention et planification, pratiquées de bout en bout avec Plakar, un outil de sauvegarde open source, sur votre propre machine."
 level: "beginner"
 duration_hours: 8
 prerequisites: ["À l'aise avec un shell Unix : fichiers, répertoires, variables d'environnement"]

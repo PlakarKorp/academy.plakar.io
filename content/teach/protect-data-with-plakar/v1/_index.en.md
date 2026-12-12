@@ -1,5 +1,5 @@
 ---
-title: "Teaching guide: Protect data with Plakar"
+title: "Teaching guide: Backup and recovery fundamentals"
 layout: "teaching-guide"
 course: "/courses/protect-data-with-plakar"
 version: "v1"
