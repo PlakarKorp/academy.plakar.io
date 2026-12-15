@@ -1,9 +1,9 @@
 ---
 aliases: ["/courses/protect-data-with-plakar/v1/08-retention/"]
-source_hash: "9de7dec3724214c23b8565420d74f0a415fabaaa300330af87f6d9c7864ce231"
+source_hash: "21f45fd304f7e78090651b33b0258bb4e62a96687cc9482a40017d821212be6c"
 title: "Rétention : supprimer, élaguer, récupérer l'espace"
 layout: "lesson"
-weight: 8
+weight: 9
 summary: "Supprimez des instantanés en toute sécurité, à la main ou selon une politique, et libérez réellement l'espace."
 duration_minutes: 40
 lab: "container"
@@ -37,7 +37,7 @@ $ plakar at @lab prune -policy weekly           # à blanc : "would keep N and d
 $ plakar at @lab prune -policy weekly -apply
 ```
 
-Les options d'une politique sont les options de requête du module 4, sans le tiret. Les options passées en ligne de commande remplacent la politique le temps d'une exécution, par exemple `prune -policy weekly -tag daily`. Utilisez `-group-by name` (ou `job`, `tag`, `root`…) pour appliquer les règles séparément à chaque ensemble de sauvegardes d'un dépôt partagé.
+Les options d'une politique sont les options de requête du module 5, sans le tiret. Les options passées en ligne de commande remplacent la politique le temps d'une exécution, par exemple `prune -policy weekly -tag daily`. Utilisez `-group-by name` (ou `job`, `tag`, `root`…) pour appliquer les règles séparément à chaque ensemble de sauvegardes d'un dépôt partagé.
 
 ## Récupérer l'espace
 

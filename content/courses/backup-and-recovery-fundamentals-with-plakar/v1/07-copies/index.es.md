@@ -1,9 +1,9 @@
 ---
 aliases: ["/courses/protect-data-with-plakar/v1/07-copies/"]
-source_hash: "d6f14fb75efb10272deb8f575c5288281fe34881f2d09455e668a9798531423f"
+source_hash: "d2a1b53873719709422e4ec1a95cc0be7681d81570c88269dd21ab52ca6c7e5d"
 title: "Más de una copia"
 layout: "lesson"
-weight: 7
+weight: 8
 summary: "Mantén copias independientes en almacenes separados, sirve un almacén por la red y empaqueta un almacén en un único archivo portátil."
 duration_minutes: 50
 lab: "container"
@@ -26,7 +26,7 @@ $ plakar at @lab sync -since 7d with @lab2  # en ambos sentidos, solo la última
 $ plakar at @lab2 sync from @lab            # trae, ejecutado desde el otro lado
 ```
 
-`sync` acepta las opciones de consulta del Módulo 4 y solo transfiere los fragmentos que le faltan al destino.
+`sync` acepta las opciones de consulta del Módulo 5 y solo transfiere los fragmentos que le faltan al destino.
 
 ## Servir un almacén por HTTP
 
@@ -46,7 +46,7 @@ El servidor solo transporta datos cifrados; la frase de contraseña se queda en 
 
 ## Almacenamiento remoto
 
-La v1.1.8 incluye los conectores `fs`, `http`, `ptar`, `tar` y `stdio`. S3, SFTP y los demás son paquetes que se instalan (Módulo 10) y luego se usan de la misma manera:
+La v1.1.8 incluye los conectores `fs`, `http`, `ptar`, `tar` y `stdio`. S3, SFTP y los demás son paquetes que se instalan (Módulo 11) y luego se usan de la misma manera:
 
 ```sh
 $ plakar store add offsite s3://s3.eu-west-3.amazonaws.com/my-backups \

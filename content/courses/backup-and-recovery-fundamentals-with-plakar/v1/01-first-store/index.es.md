@@ -1,9 +1,9 @@
 ---
 aliases: ["/courses/protect-data-with-plakar/v1/01-first-store/"]
-source_hash: "ddd429062462b6549a575e15dae116a43e47b6043f1e0bedae409bf1ec471de6"
+source_hash: "041da9cfbfc5a4dadfac3d60416cfed581aa69ca9903259484c8d627b3534063"
 title: "Instala Plakar y crea un almacén"
 layout: "lesson"
-weight: 1
+weight: 2
 summary: "Un binario `plakar` que funciona y un almacén Kloset cifrado y vacío en el laboratorio."
 duration_minutes: 40
 lab: "container"
@@ -60,7 +60,7 @@ Todo ocurre en un directorio de prácticas desechable, para que nunca toques `~/
 ```sh
 $ mkdir -p ~/plakar-lab && cd ~/plakar-lab
 $ export S=~/plakar-lab/store          # el almacén Kloset que vamos a crear
-$ export PLAKAR_PASSPHRASE='lab-only-passphrase'   # solo para el laboratorio; el módulo 6 lo sustituye
+$ export PLAKAR_PASSPHRASE='lab-only-passphrase'   # solo para el laboratorio; el módulo 7 lo sustituye
 ```
 
 Crea un pequeño conjunto de datos con texto, binarios y un árbol anidado:

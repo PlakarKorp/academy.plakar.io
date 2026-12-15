@@ -1,9 +1,9 @@
 ---
 aliases: ["/courses/protect-data-with-plakar/v1/11-capstone/"]
-source_hash: "2d74bf6e7a9837ddcec384ae9755cdfd95f8085f3f073bb8fac9f026dd5d00ec"
+source_hash: "51ffa897b24fd9fe6429c5e32252e0ac221c9cf587d66d68b5f358fa5578661f"
 title: "Proyecto final: copia de seguridad de una máquina real"
 layout: "lesson"
-weight: 11
+weight: 12
 summary: "Diseña una configuración a la que confiarías una máquina real y demuéstralo recuperándote de una pérdida simulada."
 duration_minutes: 120
 lab: "vm"

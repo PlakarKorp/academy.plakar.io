@@ -1,9 +1,9 @@
 ---
 aliases: ["/courses/protect-data-with-plakar/v1/08-retention/"]
-source_hash: "9de7dec3724214c23b8565420d74f0a415fabaaa300330af87f6d9c7864ce231"
+source_hash: "21f45fd304f7e78090651b33b0258bb4e62a96687cc9482a40017d821212be6c"
 title: "Retención: eliminar, depurar, recuperar espacio"
 layout: "lesson"
-weight: 8
+weight: 9
 summary: "Elimina instantáneas de forma segura, a mano o mediante una política, y libera de verdad el espacio."
 duration_minutes: 40
 lab: "container"
@@ -37,7 +37,7 @@ $ plakar at @lab prune -policy weekly           # simulación: "would keep N and
 $ plakar at @lab prune -policy weekly -apply
 ```
 
-Las opciones de una política son las opciones de consulta del Módulo 4 sin el guion. Las opciones de la línea de comandos sobrescriben la política durante una ejecución, por ejemplo `prune -policy weekly -tag daily`. Usa `-group-by name` (o `job`, `tag`, `root`…) para aplicar las reglas por separado a cada conjunto de copias de seguridad de un almacén compartido.
+Las opciones de una política son las opciones de consulta del Módulo 5 sin el guion. Las opciones de la línea de comandos sobrescriben la política durante una ejecución, por ejemplo `prune -policy weekly -tag daily`. Usa `-group-by name` (o `job`, `tag`, `root`…) para aplicar las reglas por separado a cada conjunto de copias de seguridad de un almacén compartido.
 
 ## Recuperar espacio
 

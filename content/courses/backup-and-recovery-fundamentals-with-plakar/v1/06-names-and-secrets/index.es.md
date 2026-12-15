@@ -1,9 +1,9 @@
 ---
 aliases: ["/courses/protect-data-with-plakar/v1/06-names-and-secrets/"]
-source_hash: "3a4e04702fe74f84a806cd5e2eb5729b4041ed1ef6e6eeff11151d54164ca6fc"
+source_hash: "a4ed45557de77426b29a9eec075e1b68df4e629e4e39c01cca52a5a4dec3cf82"
 title: "Almacenes, orígenes y frases de contraseña con nombre"
 layout: "lesson"
-weight: 6
+weight: 7
 summary: "Sustituye rutas y una frase de contraseña exportada por nombres cortos del tipo `@names`, y saca la frase de contraseña del entorno de tu shell."
 duration_minutes: 40
 lab: "container"

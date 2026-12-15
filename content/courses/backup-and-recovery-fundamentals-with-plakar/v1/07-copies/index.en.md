@@ -2,7 +2,7 @@
 aliases: ["/courses/protect-data-with-plakar/v1/07-copies/"]
 title: "More than one copy"
 layout: "lesson"
-weight: 7
+weight: 8
 summary: "Keep independent copies in separate stores, serve a store over the network, and pack a store into one portable file."
 duration_minutes: 50
 lab: "container"
@@ -25,7 +25,7 @@ $ plakar at @lab sync -since 7d with @lab2  # both directions, last week only
 $ plakar at @lab2 sync from @lab            # pull, run from the other side
 ```
 
-`sync` accepts the query flags of Module 4, and transfers only chunks the target lacks.
+`sync` accepts the query flags of Module 5, and transfers only chunks the target lacks.
 
 ## Serve a store over HTTP
 
@@ -45,7 +45,7 @@ The server only moves encrypted data; the passphrase stays on the client. Delete
 
 ## Remote storage
 
-v1.1.8 ships with the `fs`, `http`, `ptar`, `tar` and `stdio` connectors. S3, SFTP, and the rest are packages you install (Module 10), then use the same way:
+v1.1.8 ships with the `fs`, `http`, `ptar`, `tar` and `stdio` connectors. S3, SFTP, and the rest are packages you install (Module 11), then use the same way:
 
 ```sh
 $ plakar store add offsite s3://s3.eu-west-3.amazonaws.com/my-backups \

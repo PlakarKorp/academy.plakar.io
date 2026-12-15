@@ -1,5 +1,5 @@
 ---
-source_hash: "75759827e237944a03336ade61ac0bf2b2fa52185c8c3b44b20178f62db944f0"
+source_hash: "956821fa11ef0c162907765b8b620800fc3ac9bf481c741e80ad16084c0eb4f3"
 title: "Empezar a aprender"
 summary: "Aprende protección de datos practicándola, en tu propio equipo y a tu propio ritmo."
 ---
@@ -28,9 +28,9 @@ Cada curso es una secuencia de lecciones cortas. Una lección empieza explicando
 
 - Un equipo con Linux o macOS, o con Windows y WSL o una máquina virtual.
 - Soltura con una terminal: moverte entre directorios, ejecutar comandos, editar un archivo.
-- Unas 8 horas para el curso principal, repartidas como quieras.
+- Unas 9 horas para el curso principal, repartidas como quieras.
 
-Todo ocurre en un directorio de prácticas que se crea en la primera lección. Nunca tocas datos reales.
+Todo ocurre en un directorio de prácticas que se crea en la lección en la que instalas Plakar. Nunca tocas datos reales.
 
 ## Tu progreso
 

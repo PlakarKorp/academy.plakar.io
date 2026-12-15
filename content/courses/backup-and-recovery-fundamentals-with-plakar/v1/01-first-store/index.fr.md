@@ -1,9 +1,9 @@
 ---
 aliases: ["/courses/protect-data-with-plakar/v1/01-first-store/"]
-source_hash: "ddd429062462b6549a575e15dae116a43e47b6043f1e0bedae409bf1ec471de6"
+source_hash: "041da9cfbfc5a4dadfac3d60416cfed581aa69ca9903259484c8d627b3534063"
 title: "Installer Plakar et créer un dépôt"
 layout: "lesson"
-weight: 1
+weight: 2
 summary: "Un binaire `plakar` fonctionnel et un dépôt Kloset chiffré et vide dans le TP."
 duration_minutes: 40
 lab: "container"
@@ -60,7 +60,7 @@ Tout se passe dans un répertoire de TP jetable, pour ne jamais toucher à `~/.p
 ```sh
 $ mkdir -p ~/plakar-lab && cd ~/plakar-lab
 $ export S=~/plakar-lab/store          # le dépôt Kloset que nous allons créer
-$ export PLAKAR_PASSPHRASE='lab-only-passphrase'   # pour le TP uniquement ; le module 6 remplace ceci
+$ export PLAKAR_PASSPHRASE='lab-only-passphrase'   # pour le TP uniquement ; le module 7 remplace ceci
 ```
 
 Créez un petit jeu de données avec du texte, des binaires et une arborescence imbriquée :

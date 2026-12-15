@@ -2,7 +2,7 @@
 aliases: ["/courses/protect-data-with-plakar/v1/02-first-backup/"]
 title: "Your first backup"
 layout: "lesson"
-weight: 2
+weight: 3
 summary: "Take snapshots, list them, browse inside them, and see deduplication at work."
 duration_minutes: 30
 lab: "container"

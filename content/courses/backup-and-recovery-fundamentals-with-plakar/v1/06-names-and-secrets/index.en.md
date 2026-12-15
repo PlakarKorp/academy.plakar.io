@@ -2,7 +2,7 @@
 aliases: ["/courses/protect-data-with-plakar/v1/06-names-and-secrets/"]
 title: "Named stores, sources and passphrases"
 layout: "lesson"
-weight: 6
+weight: 7
 summary: "Replace paths and an exported passphrase with short `@names`, and get the passphrase out of your shell environment."
 duration_minutes: 40
 lab: "container"

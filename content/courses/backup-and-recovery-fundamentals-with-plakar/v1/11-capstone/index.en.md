@@ -2,7 +2,7 @@
 aliases: ["/courses/protect-data-with-plakar/v1/11-capstone/"]
 title: "Capstone: back up a real machine"
 layout: "lesson"
-weight: 11
+weight: 12
 summary: "Design a setup you would trust with a real machine, then prove it by recovering from a simulated loss."
 duration_minutes: 120
 lab: "vm"

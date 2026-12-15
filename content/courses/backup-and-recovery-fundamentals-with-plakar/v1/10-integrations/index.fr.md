@@ -1,9 +1,9 @@
 ---
 aliases: ["/courses/protect-data-with-plakar/v1/10-integrations/"]
-source_hash: "c0dbb73046a65b9e9d1c0b80e7c75fbf5b60b5622c6a28577b6271e101fd541f"
+source_hash: "8316c210aa6fa5fffdc530f7cd3a68c254e562e9dba50eb1b331d98c23a34532"
 title: "Intégrations"
 layout: "lesson"
-weight: 10
+weight: 11
 summary: "Installez des connecteurs pour que Plakar puisse stocker vers, sauvegarder depuis et restaurer vers autre chose que le système de fichiers local."
 duration_minutes: 40
 lab: "vm"
@@ -15,7 +15,7 @@ check: [{"q": "Quels sont les trois types de connecteurs qu'une intégration peu
 troubleshoot: ["`pkg add` vous demande de vous connecter : lancez `plakar login`, ou construisez le paquet localement avec `plakar pkg build <recipe.yaml>`.", "L'authentification SFTP échoue : assurez-vous d'abord que `ssh` vers le même hôte fonctionne avec votre clé."]
 ---
 
-Chaque intégration fournit jusqu'à trois connecteurs : un **stockage** (où réside un dépôt Kloset), un **connecteur d'importation** (une source de sauvegarde) et un **connecteur d'exportation** (une destination de restauration). Une fois installés, ils s'utilisent avec les mêmes commandes `store`, `source` et `destination` qu'au module 6.
+Chaque intégration fournit jusqu'à trois connecteurs : un **stockage** (où réside un dépôt Kloset), un **connecteur d'importation** (une source de sauvegarde) et un **connecteur d'exportation** (une destination de restauration). Une fois installés, ils s'utilisent avec les mêmes commandes `store`, `source` et `destination` qu'au module 7.
 
 | Famille | Exemples |
 | --- | --- |

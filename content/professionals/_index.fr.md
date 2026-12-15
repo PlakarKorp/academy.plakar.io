@@ -1,5 +1,5 @@
 ---
-source_hash: "6df8f0e2b7637e6988ed0d35826f891944eee783521be21e924c250005b43fed"
+source_hash: "14cac7135b30208b33982dc7650290403b45f217ef777fd174ef142fda543f86"
 title: "Pour les professionnels"
 summary: "Des compétences pratiques en sauvegarde et en reprise après sinistre, à votre rythme, sans inscription."
 ---
@@ -10,10 +10,11 @@ Les cours de l'Academy sont écrits pour la classe, et ils fonctionnent tout aus
 
 | Si vous voulez | Suivez ces leçons de *Les fondamentaux de la sauvegarde et de la restauration* |
 | --- | --- |
-| Avoir une configuration qui fonctionne dès aujourd'hui | 1, 2, 3, 6, 9 |
-| Prouver que vos sauvegardes fonctionnent vraiment | 3, 5 et l'exercice de reprise du projet final |
-| Survivre à un disque perdu ou à un rançongiciel | 7 et 8 |
-| Automatiser et surveiller | 9 |
+| Confronter votre plan aux bases | 1 |
+| Avoir une configuration qui fonctionne dès aujourd'hui | 2, 3, 4, 7, 10 |
+| Prouver que vos sauvegardes fonctionnent vraiment | 4, 6 et l'exercice de reprise du projet final |
+| Survivre à un disque perdu ou à un rançongiciel | 8 et 9 |
+| Automatiser et surveiller | 10 |
 
 Le projet final vous demande de sauvegarder une vraie machine et de mesurer le temps que prend une reprise complète. C'est un chiffre qu'il vaut mieux connaître avant d'en avoir besoin.
 

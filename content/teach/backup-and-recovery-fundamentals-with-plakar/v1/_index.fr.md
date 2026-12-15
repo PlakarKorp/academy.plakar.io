@@ -1,6 +1,6 @@
 ---
 aliases: ["/teach/protect-data-with-plakar/v1/"]
-source_hash: "19db2159ef18fa5feaa737ede2ffeb69e02d315a6d9df39e4942f40d5c8e3a4f"
+source_hash: "5855fdeee06981dd05c6923bb52f2c12be8fa49e04fae7ba4be10556f072d5e1"
 title: "Guide de l'enseignant : Les fondamentaux de la sauvegarde et de la restauration"
 layout: "teaching-guide"
 course: "/courses/backup-and-recovery-fundamentals-with-plakar"
@@ -10,11 +10,11 @@ summary: "Plans de séance, durées, préparation de la salle et repères d'éva
 
 ## Préparation de la salle
 
-- **Machines.** Une machine Linux ou macOS par étudiant, ou une machine virtuelle Linux. Les étudiants sous Windows peuvent utiliser WSL 2. Les leçons 9 et 10 nécessitent systemd et SSH, ce qui est le plus simple dans une machine virtuelle Linux.
-- **Logiciel.** Plakar v1.1.8 ou ultérieure dans la série v1.1, installé avant la première séance. La leçon 1 liste les commandes d'installation par plateforme.
-- **Réseau.** Les leçons 1 à 9 fonctionnent sans Internet une fois Plakar installé. La leçon 10 installe un paquet d'intégration depuis le serveur de paquets Plakar, ce qui nécessite Internet et un compte gratuit, ou un paquet préparé à l'avance.
+- **Machines.** Une machine Linux ou macOS par étudiant, ou une machine virtuelle Linux. Les étudiants sous Windows peuvent utiliser WSL 2. Les leçons 10 et 11 nécessitent systemd et SSH, ce qui est le plus simple dans une machine virtuelle Linux.
+- **Logiciel.** Plakar v1.1.8 ou ultérieure dans la série v1.1, installé avant la première séance. La leçon 2 liste les commandes d'installation par plateforme.
+- **Réseau.** Les leçons 1 à 10 fonctionnent sans Internet une fois Plakar installé. La leçon 11 installe un paquet d'intégration depuis le serveur de paquets Plakar, ce qui nécessite Internet et un compte gratuit, ou un paquet préparé à l'avance.
 - **Disque.** Environ 200 Mo libres par étudiant pour le répertoire de TP et les dépôts.
-- **Données.** Les étudiants n'utilisent jamais que le répertoire de TP créé dans la leçon 1. Rappelez-leur de ne pas lancer les commandes sur de vraies données.
+- **Données.** Les étudiants n'utilisent jamais que le répertoire de TP créé dans la leçon 2. Rappelez-leur de ne pas lancer les commandes sur de vraies données.
 
 ## Planning suggéré
 
@@ -23,11 +23,11 @@ Le cours tient en six séances de 90 minutes, plus le projet final comme projet 
 | Séance | Leçons |
 | --- | --- |
 | 1 | 1 et 2 |
-| 2 | 3 |
-| 3 | 4 et 5 |
-| 4 | 6 et 7 |
-| 5 | 8 et 9 |
-| 6 | 10, puis lancement du projet final |
+| 2 | 3 et 4 |
+| 3 | 5 et 6 |
+| 4 | 7 et 8 |
+| 5 | 9 et 10 |
+| 6 | 11, puis lancement du projet final |
 | Projet | Projet final, 1 à 2 semaines, noté |
 
 ## Consignes d'évaluation

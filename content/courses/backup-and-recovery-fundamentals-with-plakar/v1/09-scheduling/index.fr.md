@@ -1,9 +1,9 @@
 ---
 aliases: ["/courses/protect-data-with-plakar/v1/09-scheduling/"]
-source_hash: "a5b44384ae91bb622459e189103442e38cab39eb887a1dca2b72549b1c2ac00a"
+source_hash: "f844e2148272820457e1bae14cdfe8efa64c005dd0ffb647e9e6d025a736b8e9"
 title: "Planifiez-le"
 layout: "lesson"
-weight: 9
+weight: 10
 summary: "Des sauvegardes qui tournent sans vous, rattrapent les interruptions et échouent bruyamment."
 duration_minutes: 40
 lab: "vm"
@@ -12,10 +12,10 @@ objectives: ["Écrire un script de tâche de sauvegarde", "Le planifier avec sys
 why: "Les sauvegardes qui dépendent de la mémoire de quelqu'un finissent par ne plus être faites. Une planification en fait une routine ; signaler les échecs garantit que quelqu'un remarque quand la routine se casse. Un minuteur qui rattrape les exécutions manquées couvre l'ordinateur portable qui était fermé à 2 h du matin."
 expected_outcome: "Deux exécutions planifiées apparaissent dans le journal, et chacune ajoute un instantané `nightly` aux deux dépôts."
 check: [{"q": "Que fait `Persistent=true` dans un minuteur systemd ?", "options": ["Maintient le service en marche", "Exécute une tâche manquée au démarrage suivant", "Conserve les journaux pour toujours", "Réessaie en cas d'échec"], "answer": 1, "explain": "Si la machine était éteinte à l'heure prévue, la tâche s'exécute dès qu'elle redémarre."}, {"q": "Pourquoi commencer le script de la tâche par `set -e` ?", "options": ["Pour la rapidité", "Le premier échec arrête le script et son code de sortie remonte au planificateur", "Cela active le chiffrement", "Cela masque les erreurs"], "answer": 1, "explain": "Sans cela, une sauvegarde en échec suivie d'une commande réussie signale un succès."}, {"q": "Pourquoi la vérification complète est-elle dans une tâche hebdomadaire et non dans la tâche nocturne ?", "options": ["Elle nécessite les droits root", "Elle lit toutes les données et elle est lente ; un rythme quotidien n'est pas nécessaire", "Elle ne peut pas s'exécuter la nuit", "Elle supprime des instantanés"], "answer": 1, "explain": "Les vérifications coûteuses et la maintenance s'exécutent chaque semaine ; la tâche nocturne reste courte."}]
-troubleshoot: ["Le minuteur utilisateur ne s'exécute pas quand vous êtes déconnecté : `loginctl enable-linger $USER`.", "`plakar` introuvable dans l'unité : systemd utilise un `PATH` minimal ; utilisez le chemin absolu.", "La tâche attend une phrase secrète : le dépôt a besoin de `passphrase_cmd` (module 6)."]
+troubleshoot: ["Le minuteur utilisateur ne s'exécute pas quand vous êtes déconnecté : `loginctl enable-linger $USER`.", "`plakar` introuvable dans l'unité : systemd utilise un `PATH` minimal ; utilisez le chemin absolu.", "La tâche attend une phrase secrète : le dépôt a besoin de `passphrase_cmd` (module 7)."]
 ---
 
-Prérequis : le dépôt se déverrouille sans demander de phrase secrète (`passphrase_cmd`, module 6). Une tâche planifiée ne peut pas taper de phrase secrète.
+Prérequis : le dépôt se déverrouille sans demander de phrase secrète (`passphrase_cmd`, module 7). Une tâche planifiée ne peut pas taper de phrase secrète.
 
 ## Un script de tâche
 

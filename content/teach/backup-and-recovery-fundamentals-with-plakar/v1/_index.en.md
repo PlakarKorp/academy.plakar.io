@@ -9,11 +9,11 @@ summary: "Lesson plans, durations, classroom setup and assessment guidance for v
 
 ## Classroom setup
 
-- **Machines.** One Linux or macOS machine per student, or a Linux virtual machine. Windows students can use WSL 2. Lessons 9 and 10 need systemd and SSH, which is easiest in a Linux virtual machine.
-- **Software.** Plakar v1.1.8 or later in the v1.1 series, installed before the first session. Lesson 1 lists the install commands per platform.
-- **Network.** Lessons 1 to 9 work without internet once Plakar is installed. Lesson 10 installs an integration package from the Plakar package server, which needs internet and a free login, or a package prepared in advance.
+- **Machines.** One Linux or macOS machine per student, or a Linux virtual machine. Windows students can use WSL 2. Lessons 10 and 11 need systemd and SSH, which is easiest in a Linux virtual machine.
+- **Software.** Plakar v1.1.8 or later in the v1.1 series, installed before the first session. Lesson 2 lists the install commands per platform.
+- **Network.** Lessons 1 to 10 work without internet once Plakar is installed. Lesson 11 installs an integration package from the Plakar package server, which needs internet and a free login, or a package prepared in advance.
 - **Disk.** About 200 MB free per student for the lab directory and stores.
-- **Data.** Students only ever use the lab directory created in lesson 1. Remind them not to point the commands at real data.
+- **Data.** Students only ever use the lab directory created in lesson 2. Remind them not to point the commands at real data.
 
 ## Suggested schedule
 
@@ -22,11 +22,11 @@ The course fits in six sessions of 90 minutes, plus the capstone as a graded pro
 | Session | Lessons |
 | --- | --- |
 | 1 | 1 and 2 |
-| 2 | 3 |
-| 3 | 4 and 5 |
-| 4 | 6 and 7 |
-| 5 | 8 and 9 |
-| 6 | 10, then capstone briefing |
+| 2 | 3 and 4 |
+| 3 | 5 and 6 |
+| 4 | 7 and 8 |
+| 5 | 9 and 10 |
+| 6 | 11, then capstone briefing |
 | Project | Capstone, 1 to 2 weeks, graded |
 
 ## Assessment guidelines

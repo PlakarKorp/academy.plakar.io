@@ -2,7 +2,7 @@
 aliases: ["/courses/protect-data-with-plakar/v1/05-integrity/"]
 title: "Verify integrity"
 layout: "lesson"
-weight: 5
+weight: 6
 summary: "Prove the store is intact, and see what Plakar does when it is not."
 duration_minutes: 30
 lab: "container"

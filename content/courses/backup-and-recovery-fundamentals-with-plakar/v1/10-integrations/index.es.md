@@ -1,9 +1,9 @@
 ---
 aliases: ["/courses/protect-data-with-plakar/v1/10-integrations/"]
-source_hash: "c0dbb73046a65b9e9d1c0b80e7c75fbf5b60b5622c6a28577b6271e101fd541f"
+source_hash: "8316c210aa6fa5fffdc530f7cd3a68c254e562e9dba50eb1b331d98c23a34532"
 title: "Integraciones"
 layout: "lesson"
-weight: 10
+weight: 11
 summary: "Instala conectores para que Plakar pueda almacenar en algo más que el sistema de archivos local, hacer copias de seguridad desde ello y restaurar en ello."
 duration_minutes: 40
 lab: "vm"
@@ -15,7 +15,7 @@ check: [{"q": "¿Qué tres tipos de conectores puede proporcionar una integraci�
 troubleshoot: ["`pkg add` te pide que inicies sesión: ejecuta `plakar login`, o compila el paquete localmente con `plakar pkg build <recipe.yaml>`.", "Falla la autenticación SFTP: asegúrate primero de que `ssh` al mismo equipo funciona con tu clave."]
 ---
 
-Cada integración proporciona hasta tres conectores: un **almacenamiento** (donde reside un almacén Kloset), un **conector de importación** (un origen de copia de seguridad) y un **conector de exportación** (un destino de restauración). Una vez instalados, se usan con los mismos comandos `store`, `source` y `destination` del Módulo 6.
+Cada integración proporciona hasta tres conectores: un **almacenamiento** (donde reside un almacén Kloset), un **conector de importación** (un origen de copia de seguridad) y un **conector de exportación** (un destino de restauración). Una vez instalados, se usan con los mismos comandos `store`, `source` y `destination` del Módulo 7.
 
 | Familia | Ejemplos |
 | --- | --- |

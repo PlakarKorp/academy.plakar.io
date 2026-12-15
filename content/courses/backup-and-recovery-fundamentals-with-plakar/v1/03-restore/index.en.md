@@ -2,7 +2,7 @@
 aliases: ["/courses/protect-data-with-plakar/v1/03-restore/"]
 title: "Getting data back"
 layout: "lesson"
-weight: 3
+weight: 4
 summary: "Restore a whole snapshot, a single file, or just read a file, without disturbing the live data. A backup you have never restored is a hypothesis."
 duration_minutes: 40
 lab: "container"

@@ -1,5 +1,5 @@
 ---
-source_hash: "6df8f0e2b7637e6988ed0d35826f891944eee783521be21e924c250005b43fed"
+source_hash: "14cac7135b30208b33982dc7650290403b45f217ef777fd174ef142fda543f86"
 title: "Para profesionales"
 summary: "Habilidades prácticas de copia de seguridad y recuperación ante desastres, a tu ritmo y sin registro."
 ---
@@ -10,10 +10,11 @@ Los cursos de la Academy están escritos para el aula, y funcionan igual de bien
 
 | Si quieres | Haz estas lecciones de *Fundamentos de copia de seguridad y recuperación* |
 | --- | --- |
-| Tener una configuración funcional hoy | 1, 2, 3, 6, 9 |
-| Demostrar que tus copias de seguridad funcionan de verdad | 3, 5 y el simulacro de recuperación del proyecto final |
-| Sobrevivir a un disco perdido o a un ransomware | 7 y 8 |
-| Automatizar y supervisar | 9 |
+| Contrastar tu plan con los fundamentos | 1 |
+| Tener una configuración funcional hoy | 2, 3, 4, 7, 10 |
+| Demostrar que tus copias de seguridad funcionan de verdad | 4, 6 y el simulacro de recuperación del proyecto final |
+| Sobrevivir a un disco perdido o a un ransomware | 8 y 9 |
+| Automatizar y supervisar | 10 |
 
 El proyecto final te pide hacer una copia de seguridad de un equipo real y medir cuánto tarda una recuperación completa. Vale la pena conocer esa cifra antes de necesitarla.
 

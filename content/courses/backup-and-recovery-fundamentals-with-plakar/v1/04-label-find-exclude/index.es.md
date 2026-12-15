@@ -1,9 +1,9 @@
 ---
 aliases: ["/courses/protect-data-with-plakar/v1/04-label-find-exclude/"]
-source_hash: "9484ad5c3787e6ef06b3c283b41e0c753ddf2ca7b946df948681f0a427b8a9e4"
+source_hash: "bd6381b3191f251156213ed36bc6525a7d5217970f630f4d49ca9267df62bd27"
 title: "Etiquetar, buscar, comparar, excluir"
 layout: "lesson"
-weight: 4
+weight: 5
 summary: "Asigna a las instantáneas metadatos que puedas consultar más tarde, busca archivos a lo largo del historial, compara instantáneas y deja fuera lo que no sirve."
 duration_minutes: 40
 lab: "container"

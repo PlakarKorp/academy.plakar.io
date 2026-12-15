@@ -1,9 +1,9 @@
 ---
 aliases: ["/courses/protect-data-with-plakar/v1/09-scheduling/"]
-source_hash: "a5b44384ae91bb622459e189103442e38cab39eb887a1dca2b72549b1c2ac00a"
+source_hash: "f844e2148272820457e1bae14cdfe8efa64c005dd0ffb647e9e6d025a736b8e9"
 title: "Prográmalo"
 layout: "lesson"
-weight: 9
+weight: 10
 summary: "Copias de seguridad que se ejecutan sin ti, se ponen al día después de una interrupción y fallan de forma visible."
 duration_minutes: 40
 lab: "vm"
@@ -12,10 +12,10 @@ objectives: ["Escribir un script de tarea de copia de seguridad", "Programarlo c
 why: "Las copias de seguridad que dependen de que alguien se acuerde dejan de hacerse. Una programación las convierte en rutina; informar de los fallos garantiza que alguien se entere cuando la rutina se rompe. Un temporizador que se pone al día después de una interrupción cubre el portátil que estaba cerrado a las 2 de la madrugada."
 expected_outcome: "Aparecen dos ejecuciones programadas en el registro de systemd (journal), y cada una añade una instantánea `nightly` a ambos almacenes."
 check: [{"q": "¿Qué hace `Persistent=true` en un temporizador de systemd?", "options": ["Mantiene el servicio en ejecución", "Ejecuta una tarea perdida en el siguiente arranque", "Guarda los registros para siempre", "Reintenta en caso de fallo"], "answer": 1, "explain": "Si la máquina estaba apagada a la hora programada, la tarea se ejecuta en cuanto vuelve a estar encendida."}, {"q": "¿Por qué empezar el script de la tarea con `set -e`?", "options": ["Por velocidad", "El primer fallo detiene el script y su código de salida llega al programador de tareas", "Activa el cifrado", "Oculta los errores"], "answer": 1, "explain": "Sin él, una copia de seguridad fallida seguida de un comando correcto informa de éxito."}, {"q": "¿Por qué la verificación completa va en una tarea semanal y no en la nocturna?", "options": ["Necesita root", "Lee todos los datos y es lenta; no hace falta a diario", "No puede ejecutarse de noche", "Elimina instantáneas"], "answer": 1, "explain": "La verificación y el mantenimiento costosos se ejecutan cada semana; la tarea nocturna sigue siendo corta."}]
-troubleshoot: ["El temporizador de usuario no se ejecuta cuando cierras la sesión: `loginctl enable-linger $USER`.", "No se encuentra `plakar` dentro de la unidad: systemd usa un `PATH` mínimo; usa la ruta absoluta.", "La tarea espera una frase de contraseña: el almacén necesita `passphrase_cmd` (Módulo 6)."]
+troubleshoot: ["El temporizador de usuario no se ejecuta cuando cierras la sesión: `loginctl enable-linger $USER`.", "No se encuentra `plakar` dentro de la unidad: systemd usa un `PATH` mínimo; usa la ruta absoluta.", "La tarea espera una frase de contraseña: el almacén necesita `passphrase_cmd` (Módulo 7)."]
 ---
 
-Requisito previo: el almacén se desbloquea sin pedir nada (`passphrase_cmd`, Módulo 6). Una tarea programada no puede escribir una frase de contraseña.
+Requisito previo: el almacén se desbloquea sin pedir nada (`passphrase_cmd`, Módulo 7). Una tarea programada no puede escribir una frase de contraseña.
 
 ## Un script de tarea
 

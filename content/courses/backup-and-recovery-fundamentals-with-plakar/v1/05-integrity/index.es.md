@@ -1,9 +1,9 @@
 ---
 aliases: ["/courses/protect-data-with-plakar/v1/05-integrity/"]
-source_hash: "633be62e7bb754980e9e8abb0ff552f5b54352668312c92b17439002b591eb83"
+source_hash: "db3c5dcaeffe086a4bc145286d1c454ed8da13b887c0358d255ac54b6d9e6c69"
 title: "Verificar la integridad"
 layout: "lesson"
-weight: 5
+weight: 6
 summary: "Demuestra que el almacén está intacto y observa qué hace Plakar cuando no lo está."
 duration_minutes: 30
 lab: "container"

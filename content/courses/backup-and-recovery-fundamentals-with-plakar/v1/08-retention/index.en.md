@@ -2,7 +2,7 @@
 aliases: ["/courses/protect-data-with-plakar/v1/08-retention/"]
 title: "Retention: delete, prune, reclaim"
 layout: "lesson"
-weight: 8
+weight: 9
 summary: "Remove snapshots safely, by hand or by policy, and actually free the space."
 duration_minutes: 40
 lab: "container"
@@ -36,7 +36,7 @@ $ plakar at @lab prune -policy weekly           # dry run: "would keep N and del
 $ plakar at @lab prune -policy weekly -apply
 ```
 
-Policy options are the query flags of Module 4 without the dash. Flags on the command line override the policy for one run, e.g. `prune -policy weekly -tag daily`. Use `-group-by name` (or `job`, `tag`, `root`…) to apply the rules separately to each backup set in a shared store.
+Policy options are the query flags of Module 5 without the dash. Flags on the command line override the policy for one run, e.g. `prune -policy weekly -tag daily`. Use `-group-by name` (or `job`, `tag`, `root`…) to apply the rules separately to each backup set in a shared store.
 
 ## Reclaim space
 

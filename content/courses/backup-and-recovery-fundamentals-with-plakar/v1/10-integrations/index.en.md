@@ -2,7 +2,7 @@
 aliases: ["/courses/protect-data-with-plakar/v1/10-integrations/"]
 title: "Integrations"
 layout: "lesson"
-weight: 10
+weight: 11
 summary: "Install connectors so Plakar can store to, back up from, and restore to more than the local filesystem."
 duration_minutes: 40
 lab: "vm"
@@ -14,7 +14,7 @@ check: [{"q": "Which three kinds of connectors can an integration provide?", "op
 troubleshoot: ["`pkg add` asks you to log in: run `plakar login`, or build the package locally with `plakar pkg build <recipe.yaml>`.", "SFTP authentication fails: make sure `ssh` to the same host works with your key first."]
 ---
 
-Every integration provides up to three connectors: a **storage** (where a Kloset store lives), an **importer** (a backup source) and an **exporter** (a restore destination). Once installed, they are used through the same `store`, `source` and `destination` commands as Module 6.
+Every integration provides up to three connectors: a **storage** (where a Kloset store lives), an **importer** (a backup source) and an **exporter** (a restore destination). Once installed, they are used through the same `store`, `source` and `destination` commands as Module 7.
 
 | Family | Examples |
 | --- | --- |

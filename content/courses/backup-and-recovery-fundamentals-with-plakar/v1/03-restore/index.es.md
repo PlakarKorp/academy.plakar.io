@@ -1,9 +1,9 @@
 ---
 aliases: ["/courses/protect-data-with-plakar/v1/03-restore/"]
-source_hash: "cb0bc107aecfec55259cb4c3908e714d5606b8a2e7522049b1ae040d771a446d"
+source_hash: "c0536dd0fabb8326f88c793e74607e07c512d65e4cec70bd499a9ec879482e43"
 title: "Recuperar los datos"
 layout: "lesson"
-weight: 3
+weight: 4
 summary: "Restaura una instantánea completa, un solo archivo, o simplemente lee un archivo, sin alterar los datos en uso. Una copia de seguridad que nunca has restaurado es una hipótesis."
 duration_minutes: 40
 lab: "container"

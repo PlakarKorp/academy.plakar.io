@@ -1,9 +1,9 @@
 ---
 aliases: ["/courses/protect-data-with-plakar/v1/03-restore/"]
-source_hash: "cb0bc107aecfec55259cb4c3908e714d5606b8a2e7522049b1ae040d771a446d"
+source_hash: "c0536dd0fabb8326f88c793e74607e07c512d65e4cec70bd499a9ec879482e43"
 title: "Récupérer ses données"
 layout: "lesson"
-weight: 3
+weight: 4
 summary: "Restaurer un instantané entier, un seul fichier, ou simplement lire un fichier, sans toucher aux données en service. Une sauvegarde que vous n'avez jamais restaurée n'est qu'une hypothèse."
 duration_minutes: 40
 lab: "container"

@@ -2,7 +2,7 @@
 aliases: ["/courses/protect-data-with-plakar/v1/01-first-store/"]
 title: "Install Plakar and create a store"
 layout: "lesson"
-weight: 1
+weight: 2
 summary: "A working `plakar` binary and an encrypted, empty Kloset store in the lab."
 duration_minutes: 40
 lab: "container"
@@ -59,7 +59,7 @@ Everything happens in a throwaway lab directory so you never touch `~/.plakar` o
 ```sh
 $ mkdir -p ~/plakar-lab && cd ~/plakar-lab
 $ export S=~/plakar-lab/store          # the Kloset store we will create
-$ export PLAKAR_PASSPHRASE='lab-only-passphrase'   # lab only; Module 6 replaces this
+$ export PLAKAR_PASSPHRASE='lab-only-passphrase'   # lab only; Module 7 replaces this
 ```
 
 Create a small dataset with text, binaries and a nested tree:

@@ -27,9 +27,9 @@ Each course is a sequence of short lessons. A lesson starts with **why it matter
 
 - A computer running Linux or macOS, or Windows with WSL or a virtual machine.
 - Comfort with a terminal: moving between directories, running commands, editing a file.
-- About 8 hours for the flagship course, split however you like.
+- About 9 hours for the flagship course, split however you like.
 
-Everything happens in a lab directory created in the first lesson. You never touch real data.
+Everything happens in a lab directory created in the lesson that installs Plakar. You never touch real data.
 
 ## Your progress
 

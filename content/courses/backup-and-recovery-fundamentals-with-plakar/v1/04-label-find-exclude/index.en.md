@@ -2,7 +2,7 @@
 aliases: ["/courses/protect-data-with-plakar/v1/04-label-find-exclude/"]
 title: "Label, find, compare, exclude"
 layout: "lesson"
-weight: 4
+weight: 5
 summary: "Give snapshots metadata you can query later, find files across history, compare snapshots, and keep junk out."
 duration_minutes: 40
 lab: "container"

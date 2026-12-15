@@ -1,5 +1,5 @@
 ---
-source_hash: "75759827e237944a03336ade61ac0bf2b2fa52185c8c3b44b20178f62db944f0"
+source_hash: "956821fa11ef0c162907765b8b620800fc3ac9bf481c741e80ad16084c0eb4f3"
 title: "Commencer à apprendre"
 summary: "Apprenez la protection des données en pratiquant, sur votre propre machine, à votre rythme."
 ---
@@ -28,9 +28,9 @@ Chaque cours est une suite de leçons courtes. Une leçon commence par **l'enjeu
 
 - Un ordinateur sous Linux ou macOS, ou sous Windows avec WSL ou une machine virtuelle.
 - Être à l'aise avec un terminal : se déplacer entre les répertoires, lancer des commandes, modifier un fichier.
-- Environ 8 heures pour le cours phare, à répartir comme vous le souhaitez.
+- Environ 9 heures pour le cours phare, à répartir comme vous le souhaitez.
 
-Tout se passe dans un répertoire de TP créé lors de la première leçon. Vous ne touchez jamais à de vraies données.
+Tout se passe dans un répertoire de TP créé dans la leçon qui installe Plakar. Vous ne touchez jamais à de vraies données.
 
 ## Votre progression
 

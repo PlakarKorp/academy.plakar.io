@@ -1,9 +1,9 @@
 ---
 aliases: ["/courses/protect-data-with-plakar/v1/02-first-backup/"]
-source_hash: "34f673f8dc6ffc1d25fafd9383a4272bfd8d474fc447b07033c3e866c2e0a506"
+source_hash: "f477f3a68e2256cee3dbe3996213c72fd555620778b783865f104608e1066d36"
 title: "Tu primera copia de seguridad"
 layout: "lesson"
-weight: 2
+weight: 3
 summary: "Toma instantáneas, lístalas, explora su contenido y observa la deduplicación en acción."
 duration_minutes: 30
 lab: "container"
