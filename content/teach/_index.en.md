@@ -7,7 +7,7 @@ Plakar Academy courses are built to be taught as they are. Each one comes with a
 
 ## Adopt a course in four steps
 
-1. **Evaluate.** Read the course page and its [teaching guide](protect-data-with-plakar/v1/). Both are public, so you can judge a course before contacting anyone.
+1. **Evaluate.** Read the course page and its [teaching guide](backup-and-recovery-fundamentals-with-plakar/v1/). Both are public, so you can judge a course before contacting anyone.
 2. **Prepare the classroom.** Follow the classroom setup in the guide. Students need a Unix shell and the Plakar binary; the course works offline once installed.
 3. **Pin the version.** Courses are versioned. Link to the version's lesson URLs (`/v1/`) and your class keeps the same edition all year, even when a new one is published.
 4. **Get instructor materials.** Worked solutions and assessment variants are shared with teachers through the [Educator Program](../educators/).

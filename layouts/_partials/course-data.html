@@ -5,6 +5,8 @@
 {{- $lessons := where $v.Pages.ByWeight "Params.kind" "!=" "reference" -}}
 {{- $refs := where $v.Pages.ByWeight "Params.kind" "reference" -}}
 {{- $root := cond (isset .Params "current") . $v.Parent -}}
-{{- $key := printf "%s@%s" (path.Base (strings.TrimSuffix "/" $root.File.Dir)) (path.Base (strings.TrimSuffix "/" $v.File.Dir)) -}}
+{{- /* progress_key keeps learners' saved progress when a course directory is renamed. */ -}}
+{{- $name := or $root.Params.progress_key (path.Base (strings.TrimSuffix "/" $root.File.Dir)) -}}
+{{- $key := printf "%s@%s" $name (path.Base (strings.TrimSuffix "/" $v.File.Dir)) -}}
 {{- $slugs := slice }}{{ range $lessons }}{{ $slugs = $slugs | append (path.Base (strings.TrimSuffix "/" .File.Dir)) }}{{ end -}}
 {{- return dict "version" $v "root" $root "lessons" $lessons "refs" $refs "key" $key "slugs" $slugs -}}

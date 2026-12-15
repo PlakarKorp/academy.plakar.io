@@ -1,5 +1,5 @@
 ---
-source_hash: "914785842dca67de2800eccf64ad8cec9a2fa68dbe1c4804c7ba5f8b14e614c2"
+source_hash: "4cda5f6af5153a13bea4be0efd3d4dd5ad8c3700319e4fa09a2d1fd880e3f356"
 title: "Licencia"
 summary: "El contenido de los cursos se puede copiar, adaptar y redistribuir libremente citando la autoría."
 ---
@@ -8,7 +8,7 @@ summary: "El contenido de los cursos se puede copiar, adaptar y redistribuir lib
 
 El texto, los ejercicios y las figuras de los cursos tienen una [licencia Creative Commons Atribución 4.0 Internacional](https://creativecommons.org/licenses/by/4.0/). Puedes compartirlos y adaptarlos con cualquier fin, incluso comercial, siempre que cites la autoría de forma adecuada, por ejemplo:
 
-> "Protect data with Plakar", Plakar Academy, https://academy.plakar.io, CC BY 4.0.
+> "Fundamentos de copia de seguridad y recuperación", Plakar Academy, https://academy.plakar.io, CC BY 4.0.
 
 ## Software
 

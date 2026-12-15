@@ -1,5 +1,5 @@
 ---
-source_hash: "4714d76efdb0c8fb0d4290b31b438c669f91cfead7b82cf023a94cc8ca7945f6"
+source_hash: "3ccdbdc818bda35d6059e6e982d5adcc42415c7f63bded5da51ab19be9d2ecc5"
 title: "Enseigner avec Plakar"
 summary: "Adoptez un cours complet, prêt à enseigner, sans avoir à rédiger vos propres supports."
 ---
@@ -8,7 +8,7 @@ Les cours de Plakar Academy sont conçus pour être enseignés tels quels. Chacu
 
 ## Adopter un cours en quatre étapes
 
-1. **Évaluer.** Lisez la page du cours et son [guide de l'enseignant](protect-data-with-plakar/v1/). Les deux sont publics : vous pouvez juger un cours avant de contacter qui que ce soit.
+1. **Évaluer.** Lisez la page du cours et son [guide de l'enseignant](backup-and-recovery-fundamentals-with-plakar/v1/). Les deux sont publics : vous pouvez juger un cours avant de contacter qui que ce soit.
 2. **Préparer la salle.** Suivez la préparation de la salle décrite dans le guide. Les étudiants ont besoin d'un shell Unix et du binaire Plakar ; une fois l'installation faite, le cours fonctionne hors ligne.
 3. **Figer la version.** Les cours sont versionnés. Faites pointer vos liens vers les URL des leçons de la version (`/v1/`) et votre classe garde la même édition toute l'année, même quand une nouvelle est publiée.
 4. **Obtenir les ressources pour l'enseignant.** Les corrigés et les variantes d'évaluation sont partagés avec les enseignants via le [programme enseignants](../educators/).

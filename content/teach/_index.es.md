@@ -1,5 +1,5 @@
 ---
-source_hash: "4714d76efdb0c8fb0d4290b31b438c669f91cfead7b82cf023a94cc8ca7945f6"
+source_hash: "3ccdbdc818bda35d6059e6e982d5adcc42415c7f63bded5da51ab19be9d2ecc5"
 title: "Enseñar con Plakar"
 summary: "Adopta un curso completo y listo para enseñar sin tener que escribir tus propios materiales."
 ---
@@ -8,7 +8,7 @@ Los cursos de Plakar Academy están hechos para impartirse tal como son. Cada un
 
 ## Adopta un curso en cuatro pasos
 
-1. **Evalúa.** Lee la página del curso y su [guía docente](protect-data-with-plakar/v1/). Ambas son públicas, así que puedes valorar un curso antes de contactar con nadie.
+1. **Evalúa.** Lee la página del curso y su [guía docente](backup-and-recovery-fundamentals-with-plakar/v1/). Ambas son públicas, así que puedes valorar un curso antes de contactar con nadie.
 2. **Prepara el aula.** Sigue la preparación del aula descrita en la guía. Los estudiantes necesitan un shell Unix y el binario de Plakar; una vez instalado, el curso funciona sin conexión.
 3. **Fija la versión.** Los cursos están versionados. Enlaza las URL de las lecciones de la versión (`/v1/`) y tu clase mantendrá la misma edición todo el año, aunque se publique una nueva.
 4. **Obtén los materiales para el profesorado.** Las soluciones detalladas y las variantes de evaluación se comparten con los docentes a través del [Programa para docentes](../educators/).

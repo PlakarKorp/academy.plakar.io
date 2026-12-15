@@ -7,7 +7,7 @@ summary: "Course content is free to copy, adapt and redistribute with attributio
 
 Course text, exercises and figures are licensed under the [Creative Commons Attribution 4.0 International licence](https://creativecommons.org/licenses/by/4.0/). You may share and adapt them for any purpose, including commercial, as long as you give appropriate credit, for example:
 
-> "Protect data with Plakar", Plakar Academy, https://academy.plakar.io, CC BY 4.0.
+> "Backup and recovery fundamentals", Plakar Academy, https://academy.plakar.io, CC BY 4.0.
 
 ## Software
 
