@@ -32,7 +32,7 @@ $ plakar at $S ls -tags
 
 ## Query flags
 
-`ls`, `check`, `locate`, `mount`, `sync`, `rm` and `prune` share the same selection flags (`plakar help query`). Matchers select, filters narrow:
+`ls`, `check`, `locate`, `mount`, `sync` and `prune` share the same selection flags (`plakar help query`); `rm` takes the filters only. Matchers select, filters narrow:
 
 | Kind | Flags | Combined as |
 | --- | --- | --- |

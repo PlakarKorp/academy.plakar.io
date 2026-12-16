@@ -1,6 +1,6 @@
 ---
 aliases: ["/courses/protect-data-with-plakar/v1/reference/"]
-source_hash: "ed4f8b5c6e7da0f47aa169364d4b5ea8317e0270ecf6fb79d570e30e0c48e4d3"
+source_hash: "d1e1fcfc10d12e712d4460678aa6ea13662d4c2819e2f8287d0031a4835c884e"
 title: "Hoja de referencia"
 layout: "lesson"
 weight: 99
@@ -36,11 +36,11 @@ summary: "Comandos, códigos de salida y variables de entorno en una sola págin
 | Código | Significado |
 | --- | --- |
 | 0 | Éxito |
-| 1 | Error general |
-| 64 | Argumentos u opciones no válidos |
+| 1 | Error general, incluido un archivo de clave ausente o un `passphrase_cmd` que falla |
+| 2 | Opción no válida (se muestra la ayuda de uso) |
 | 65 | Ha fallado la verificación de integridad de los datos |
 | 66 | No se ha podido abrir o encontrar el almacén |
-| 77 | Frase de contraseña incorrecta, archivo de clave ausente o almacén sin cifrar sin `PLAKAR_INSECURE_PLAINTEXT` |
+| 77 | Frase de contraseña incorrecta o almacén sin cifrar sin `PLAKAR_INSECURE_PLAINTEXT` |
 | 78 | Versión de almacén incompatible |
 
 ## Entorno y archivos

@@ -35,11 +35,11 @@ summary: "Commands, exit codes and environment variables on one page."
 | Code | Meaning |
 | --- | --- |
 | 0 | Success |
-| 1 | General error |
-| 64 | Invalid arguments or flags |
+| 1 | General error, including a missing key file or a failing `passphrase_cmd` |
+| 2 | Invalid flag (usage is printed) |
 | 65 | Data integrity check failed |
 | 66 | Store could not be opened or found |
-| 77 | Wrong passphrase, missing key file, or plaintext store without `PLAKAR_INSECURE_PLAINTEXT` |
+| 77 | Wrong passphrase, or plaintext store without `PLAKAR_INSECURE_PLAINTEXT` |
 | 78 | Incompatible store version |
 
 ## Environment and files

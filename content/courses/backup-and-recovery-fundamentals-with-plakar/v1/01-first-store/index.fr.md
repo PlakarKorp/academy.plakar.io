@@ -1,6 +1,6 @@
 ---
 aliases: ["/courses/protect-data-with-plakar/v1/01-first-store/"]
-source_hash: "041da9cfbfc5a4dadfac3d60416cfed581aa69ca9903259484c8d627b3534063"
+source_hash: "d2f29ff7676a345e03f54f417738362f89089ba8ff7be68b056b0f48c7e17a84"
 title: "Installer Plakar et créer un dépôt"
 layout: "lesson"
 weight: 2
@@ -35,7 +35,7 @@ Chaque commande prend la forme `plakar [at <store>] <subcommand> …`. Sans `at`
 | Debian / Ubuntu | Ajoutez le dépôt APT, puis `sudo apt-get install plakar` (étapes complètes ci-dessous) |
 | Fedora / RPM | Ajoutez `/etc/yum.repos.d/plakar.repo`, puis `sudo dnf install plakar` |
 | Arch | `yay -S plakar` |
-| Toute plateforme, avec Go ≥ 1.26.10 | `go install github.com/PlakarKorp/plakar@latest` |
+| Toute plateforme, avec Go ≥ 1.26.10 | `go install github.com/PlakarKorp/plakar@v1.1.8` |
 | Windows / autres | Binaire depuis plakar.io/download, placé dans votre `PATH` |
 
 Debian / Ubuntu en détail :
@@ -69,7 +69,7 @@ Créez un petit jeu de données avec du texte, des binaires et une arborescence 
 $ mkdir -p data/docs data/src data/media data/tmp
 $ for i in $(seq 1 20); do echo "note $i: $(date)" > data/docs/note$i.md; done
 $ printf 'package main\n\nfunc main() {}\n' > data/src/main.go
-$ head -c 20M /dev/urandom > data/media/blob.bin
+$ head -c $((20*1024*1024)) /dev/urandom > data/media/blob.bin
 $ echo scratch > data/tmp/cache.tmp
 ```
 

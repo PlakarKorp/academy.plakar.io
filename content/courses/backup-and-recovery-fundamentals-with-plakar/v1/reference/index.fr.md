@@ -1,6 +1,6 @@
 ---
 aliases: ["/courses/protect-data-with-plakar/v1/reference/"]
-source_hash: "ed4f8b5c6e7da0f47aa169364d4b5ea8317e0270ecf6fb79d570e30e0c48e4d3"
+source_hash: "d1e1fcfc10d12e712d4460678aa6ea13662d4c2819e2f8287d0031a4835c884e"
 title: "Aide-mémoire"
 layout: "lesson"
 weight: 99
@@ -36,11 +36,11 @@ summary: "Commandes, codes de sortie et variables d'environnement sur une seule 
 | Code | Signification |
 | --- | --- |
 | 0 | Succès |
-| 1 | Erreur générale |
-| 64 | Arguments ou options invalides |
+| 1 | Erreur générale, y compris un fichier de clé manquant ou un `passphrase_cmd` qui échoue |
+| 2 | Option invalide (l'aide d'utilisation est affichée) |
 | 65 | Échec de la vérification d'intégrité des données |
 | 66 | Dépôt impossible à ouvrir ou introuvable |
-| 77 | Phrase secrète incorrecte, fichier de clé manquant, ou dépôt en clair sans `PLAKAR_INSECURE_PLAINTEXT` |
+| 77 | Phrase secrète incorrecte, ou dépôt en clair sans `PLAKAR_INSECURE_PLAINTEXT` |
 | 78 | Version de dépôt incompatible |
 
 ## Environnement et fichiers

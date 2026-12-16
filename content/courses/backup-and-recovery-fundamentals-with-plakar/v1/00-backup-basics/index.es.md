@@ -1,5 +1,5 @@
 ---
-source_hash: "f96aa2685c2e6906c1fc3a5e7ce8b2011ab71f495964daf3ce01aac17c45f153"
+source_hash: "3d7bb3bfa1c76b6c3317980ce7e6a32c2d25ac560367158b2f34bfe9558f5f6d"
 title: "Fundamentos de la copia de seguridad"
 layout: "lesson"
 weight: 1
@@ -84,7 +84,7 @@ La regla práctica habitual:
 - en **2** tipos de almacenamiento, para que un mismo fallo no afecte a ambas;
 - **1** de ellas externa, fuera del alcance de un desastre local.
 
-Cada copia debería ser su propio **dominio de fallo**: un disco, un lugar y unas credenciales distintos. Frente al ransomware, al menos una copia debería además estar fuera del alcance de las máquinas que protege: desconectada, o en un servidor que rechace los borrados.
+Cada copia debería ser su propio **dominio de fallo**: un disco, un lugar y unas credenciales distintos. Frente al ransomware, al menos una copia debería además estar fuera del alcance de las máquinas que protege: desconectada, o en un almacenamiento en el que esas máquinas no puedan escribir ni borrar.
 
 ## Solo una restauración sirve de prueba
 

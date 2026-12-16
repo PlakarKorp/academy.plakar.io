@@ -10,7 +10,7 @@ concepts: ["3-2-1-rule", "failure-domains", "ransomware-resilience"]
 objectives: ["Keep independent copies in separate stores", "Serve a store over the network safely", "Pack a store into a portable archive"]
 why: "One store is one failure domain: one disk, one bucket, one set of credentials. Ransomware goes after every backup it can reach. The 3-2-1 rule (three copies, two media, one off-site) and copies that a client cannot delete are what survive a bad day."
 expected_outcome: "Both stores list the same snapshot IDs, and a note restored from the portable archive matches the original."
-check: [{"q": "What does 3-2-1 stand for?", "options": ["3 backups a day, 2 checks, 1 restore", "3 copies, 2 kinds of media, 1 off-site", "3 stores, 2 keys, 1 admin", "3 weeks, 2 months, 1 year"], "answer": 1, "explain": "Three copies of the data, on two kinds of media, with one off-site."}, {"q": "You run `sync to` twice with no new snapshot in between. What does the second run transfer?", "options": ["Everything again", "Nothing", "Only metadata", "The newest snapshot"], "answer": 1, "explain": "Sync copies what the target lacks. That makes it safe to schedule."}, {"q": "Why does `plakar server` refuse deletes by default?", "options": ["Deletes are slow", "So a compromised client cannot erase the history", "HTTP cannot delete", "It saves disk space"], "answer": 1, "explain": "A backup server that obeys any delete is one stolen credential away from empty."}]
+check: [{"q": "What does 3-2-1 stand for?", "options": ["3 backups a day, 2 checks, 1 restore", "3 copies, 2 kinds of media, 1 off-site", "3 stores, 2 keys, 1 admin", "3 weeks, 2 months, 1 year"], "answer": 1, "explain": "Three copies of the data, on two kinds of media, with one off-site."}, {"q": "You run `sync to` twice with no new snapshot in between. What does the second run transfer?", "options": ["Everything again", "Nothing", "Only metadata", "The newest snapshot"], "answer": 1, "explain": "Sync copies what the target lacks. That makes it safe to schedule."}, {"q": "A client uses a store through `plakar server` started without `-allow-delete`. Can it remove snapshots?", "options": ["No, every delete is refused", "Yes: `rm` and `prune` still work; only physical deletion of stored data is refused", "Only with the passphrase of the server", "Only after `maintenance`"], "answer": 1, "explain": "`-allow-delete` controls physical deletion, such as reclaiming space. Removing a snapshot is a write the server accepts. A copy a compromised client cannot erase has to be out of its reach."}]
 troubleshoot: ["Sync asks for a passphrase: the other store needs its own `passphrase_cmd`.", "HTTP store refuses access: check that `auth_token` matches the server's `-token`.", "Token over plain HTTP refused: add `insecure=true` in the lab only; use HTTPS elsewhere."]
 ---
 
@@ -41,7 +41,7 @@ $ plakar store add remote http://127.0.0.1:9876 auth_token=s3cret insecure=true 
 $ plakar at @remote ls
 ```
 
-The server only moves encrypted data; the passphrase stays on the client. Deletes are refused unless the server runs with `-allow-delete`. Off localhost, use `-cert` and `-key` for HTTPS; `insecure=true` is only for sending a token over plain HTTP in a lab.
+The server only moves encrypted data; the passphrase stays on the client. Without `-allow-delete` it refuses to physically delete stored data, so `maintenance` cannot reclaim space through it, but a client can still remove snapshots with `rm` or `prune`. A copy that a compromised client cannot erase must be out of its reach: pulled by the backup host with `sync from`, or kept offline as a `.ptar`. Off localhost, use `-cert` and `-key` for HTTPS; `insecure=true` is only for sending a token over plain HTTP in a lab.
 
 ## Remote storage
 
@@ -56,7 +56,7 @@ $ plakar at @lab sync to @offsite
 
 ## Portable archives: ptar
 
-A `.ptar` file is a complete, encrypted Kloset store in one file. Good for cold storage, removable media, or handing a backup to someone.
+A `.ptar` file is a complete, encrypted Kloset store in one file. Good for cold storage, removable media, or handing a backup to someone. It has its own passphrase: `ptar` asks for the source store's passphrase (it does not run `passphrase_cmd`), then twice for the new archive's, which is the one you give to open it later.
 
 ```sh
 $ plakar ptar -o ~/plakar-lab/lab.ptar -k @lab               # bundle an existing store

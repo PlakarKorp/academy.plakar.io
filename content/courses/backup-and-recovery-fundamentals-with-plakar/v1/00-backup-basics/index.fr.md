@@ -1,5 +1,5 @@
 ---
-source_hash: "f96aa2685c2e6906c1fc3a5e7ce8b2011ab71f495964daf3ce01aac17c45f153"
+source_hash: "3d7bb3bfa1c76b6c3317980ce7e6a32c2d25ac560367158b2f34bfe9558f5f6d"
 title: "Les bases de la sauvegarde"
 layout: "lesson"
 weight: 1
@@ -84,7 +84,7 @@ La règle empirique habituelle :
 - sur **2** types de stockage, pour qu'une même panne ne touche pas les deux ;
 - dont **1** hors site, hors d'atteinte d'un sinistre local.
 
-Chaque copie devrait constituer son propre **domaine de défaillance** : un disque, un lieu et un jeu d'identifiants différents. Face aux rançongiciels, au moins une copie devrait aussi être hors d'atteinte des machines qu'elle protège : hors ligne, ou sur un serveur qui refuse les suppressions.
+Chaque copie devrait constituer son propre **domaine de défaillance** : un disque, un lieu et un jeu d'identifiants différents. Face aux rançongiciels, au moins une copie devrait aussi être hors d'atteinte des machines qu'elle protège : hors ligne, ou sur un stockage où ces machines ne peuvent ni écrire ni supprimer.
 
 ## Seule une restauration fait foi
 

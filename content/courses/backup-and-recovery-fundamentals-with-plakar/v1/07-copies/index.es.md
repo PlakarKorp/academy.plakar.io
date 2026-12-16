@@ -1,6 +1,6 @@
 ---
 aliases: ["/courses/protect-data-with-plakar/v1/07-copies/"]
-source_hash: "d2a1b53873719709422e4ec1a95cc0be7681d81570c88269dd21ab52ca6c7e5d"
+source_hash: "e9d06e0b745589550378a169beb18544e608d7b1104301dcdda5960b74022a56"
 title: "Más de una copia"
 layout: "lesson"
 weight: 8
@@ -11,7 +11,7 @@ concepts: ["3-2-1-rule", "failure-domains", "ransomware-resilience"]
 objectives: ["Mantener copias independientes en almacenes separados", "Servir un almacén por la red de forma segura", "Empaquetar un almacén en un archivo portátil"]
 why: "Un almacén es un único dominio de fallo: un disco, un bucket, un conjunto de credenciales. El ransomware ataca todas las copias de seguridad que puede alcanzar. La regla 3-2-1 (tres copias, dos soportes, una externa) y las copias que un cliente no puede borrar son lo que sobrevive a un mal día."
 expected_outcome: "Ambos almacenes muestran los mismos ID de instantánea, y una nota restaurada desde el archivo portátil coincide con la original."
-check: [{"q": "¿Qué significa 3-2-1?", "options": ["3 copias de seguridad al día, 2 verificaciones, 1 restauración", "3 copias, 2 tipos de soporte, 1 externa", "3 almacenes, 2 claves, 1 administrador", "3 semanas, 2 meses, 1 año"], "answer": 1, "explain": "Tres copias de los datos, en dos tipos de soporte, con una de ellas externa."}, {"q": "Ejecutas `sync to` dos veces sin ninguna instantánea nueva entre medias. ¿Qué transfiere la segunda ejecución?", "options": ["Todo otra vez", "Nada", "Solo los metadatos", "La instantánea más reciente"], "answer": 1, "explain": "La sincronización copia lo que le falta al destino. Por eso es seguro programarla."}, {"q": "¿Por qué `plakar server` rechaza los borrados por defecto?", "options": ["Los borrados son lentos", "Para que un cliente comprometido no pueda borrar el historial", "HTTP no puede borrar", "Ahorra espacio en disco"], "answer": 1, "explain": "Un servidor de copias de seguridad que obedece cualquier borrado está a una credencial robada de quedarse vacío."}]
+check: [{"q": "¿Qué significa 3-2-1?", "options": ["3 copias de seguridad al día, 2 verificaciones, 1 restauración", "3 copias, 2 tipos de soporte, 1 externa", "3 almacenes, 2 claves, 1 administrador", "3 semanas, 2 meses, 1 año"], "answer": 1, "explain": "Tres copias de los datos, en dos tipos de soporte, con una de ellas externa."}, {"q": "Ejecutas `sync to` dos veces sin ninguna instantánea nueva entre medias. ¿Qué transfiere la segunda ejecución?", "options": ["Todo otra vez", "Nada", "Solo los metadatos", "La instantánea más reciente"], "answer": 1, "explain": "La sincronización copia lo que le falta al destino. Por eso es seguro programarla."}, {"q": "Un cliente usa un almacén a través de `plakar server` iniciado sin `-allow-delete`. ¿Puede eliminar instantáneas?", "options": ["No, se rechaza cualquier borrado", "Sí: `rm` y `prune` siguen funcionando; solo se rechaza el borrado físico de los datos almacenados", "Solo con la frase de contraseña del servidor", "Solo después de `maintenance`"], "answer": 1, "explain": "`-allow-delete` controla el borrado físico, por ejemplo recuperar espacio. Eliminar una instantánea es una escritura que el servidor acepta. Una copia que un cliente comprometido no pueda borrar tiene que estar fuera de su alcance."}]
 troubleshoot: ["La sincronización pide una frase de contraseña: el otro almacén necesita su propio `passphrase_cmd`.", "El almacén HTTP deniega el acceso: comprueba que `auth_token` coincide con el `-token` del servidor.", "Se rechaza el token por HTTP sin cifrar: añade `insecure=true` solo en el laboratorio; en cualquier otro sitio usa HTTPS."]
 ---
 
@@ -42,7 +42,7 @@ $ plakar store add remote http://127.0.0.1:9876 auth_token=s3cret insecure=true 
 $ plakar at @remote ls
 ```
 
-El servidor solo transporta datos cifrados; la frase de contraseña se queda en el cliente. Los borrados se rechazan salvo que el servidor se ejecute con `-allow-delete`. Fuera de localhost, usa `-cert` y `-key` para HTTPS; `insecure=true` solo sirve para enviar un token por HTTP sin cifrar en un laboratorio.
+El servidor solo transporta datos cifrados; la frase de contraseña se queda en el cliente. Sin `-allow-delete` rechaza el borrado físico de datos almacenados, así que `maintenance` no puede recuperar espacio a través de él, pero un cliente aún puede eliminar instantáneas con `rm` o `prune`. Una copia que un cliente comprometido no pueda borrar debe estar fuera de su alcance: la recoge el equipo de copias de seguridad con `sync from`, o se guarda desconectada como `.ptar`. Fuera de localhost, usa `-cert` y `-key` para HTTPS; `insecure=true` solo sirve para enviar un token por HTTP sin cifrar en un laboratorio.
 
 ## Almacenamiento remoto
 
@@ -57,7 +57,7 @@ $ plakar at @lab sync to @offsite
 
 ## Archivos portátiles: ptar
 
-Un archivo `.ptar` es un almacén Kloset completo y cifrado en un solo archivo. Sirve para el almacenamiento en frío, los soportes extraíbles o para entregarle una copia de seguridad a alguien.
+Un archivo `.ptar` es un almacén Kloset completo y cifrado en un solo archivo. Sirve para el almacenamiento en frío, los soportes extraíbles o para entregarle una copia de seguridad a alguien. Tiene su propia frase de contraseña: `ptar` pide la del almacén de origen (no ejecuta `passphrase_cmd`) y después dos veces la del nuevo archivo, que es la que darás para abrirlo más adelante.
 
 ```sh
 $ plakar ptar -o ~/plakar-lab/lab.ptar -k @lab               # empaqueta un almacén existente

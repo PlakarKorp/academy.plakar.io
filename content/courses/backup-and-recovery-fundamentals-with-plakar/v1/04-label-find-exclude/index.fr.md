@@ -1,6 +1,6 @@
 ---
 aliases: ["/courses/protect-data-with-plakar/v1/04-label-find-exclude/"]
-source_hash: "bd6381b3191f251156213ed36bc6525a7d5217970f630f4d49ca9267df62bd27"
+source_hash: "0695d2929fe9cd017e8c2f6ac02c27bd3ee29f79097f0e703b2b9a3cae2af0db"
 title: "Étiqueter, retrouver, comparer, exclure"
 layout: "lesson"
 weight: 5
@@ -33,7 +33,7 @@ $ plakar at $S ls -tags
 
 ## Options de requête
 
-`ls`, `check`, `locate`, `mount`, `sync`, `rm` et `prune` partagent les mêmes options de sélection (`plakar help query`). Les sélecteurs choisissent, les filtres restreignent :
+`ls`, `check`, `locate`, `mount`, `sync` et `prune` partagent les mêmes options de sélection (`plakar help query`) ; `rm` n'accepte que les filtres. Les sélecteurs choisissent, les filtres restreignent :
 
 | Type | Options | Combinaison |
 | --- | --- | --- |

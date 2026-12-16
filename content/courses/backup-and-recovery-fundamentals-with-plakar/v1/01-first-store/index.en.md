@@ -34,7 +34,7 @@ Every command takes the form `plakar [at <store>] <subcommand> …`. Without `at
 | Debian / Ubuntu | Add the APT repository, then `sudo apt-get install plakar` (full steps below) |
 | Fedora / RPM | Add `/etc/yum.repos.d/plakar.repo`, then `sudo dnf install plakar` |
 | Arch | `yay -S plakar` |
-| Any, with Go ≥ 1.26.10 | `go install github.com/PlakarKorp/plakar@latest` |
+| Any, with Go ≥ 1.26.10 | `go install github.com/PlakarKorp/plakar@v1.1.8` |
 | Windows / others | Binary from plakar.io/download, placed on your `PATH` |
 
 Debian / Ubuntu in full:
@@ -68,7 +68,7 @@ Create a small dataset with text, binaries and a nested tree:
 $ mkdir -p data/docs data/src data/media data/tmp
 $ for i in $(seq 1 20); do echo "note $i: $(date)" > data/docs/note$i.md; done
 $ printf 'package main\n\nfunc main() {}\n' > data/src/main.go
-$ head -c 20M /dev/urandom > data/media/blob.bin
+$ head -c $((20*1024*1024)) /dev/urandom > data/media/blob.bin
 $ echo scratch > data/tmp/cache.tmp
 ```
 

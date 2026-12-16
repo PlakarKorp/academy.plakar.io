@@ -83,7 +83,7 @@ The usual rule of thumb:
 - on **2** kinds of storage, so one fault does not hit both;
 - **1** of them off-site, out of reach of a local disaster.
 
-Each copy should be its own **failure domain**: a different disk, place and set of credentials. Against ransomware, at least one copy should also be out of reach of the machines it protects: offline, or on a server that refuses deletes.
+Each copy should be its own **failure domain**: a different disk, place and set of credentials. Against ransomware, at least one copy should also be out of reach of the machines it protects: offline, or on storage those machines cannot write to or delete from.
 
 ## A restore is the only proof
 
