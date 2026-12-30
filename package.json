@@ -5,7 +5,7 @@
     "predev": "node scripts/check-hugo-version.mjs && python3 scripts/build-fallback.py",
     "dev": "hugo server",
     "prebuild": "node scripts/check-hugo-version.mjs && python3 scripts/build-fallback.py",
-    "build": "hugo --gc --minify",
+    "build": "hugo --gc --minify && cp public/en/404.html public/404.html",
     "check": "npm run prebuild && hugo --gc --quiet -d .build/check && node scripts/check-links.mjs .build/check",
     "format": "prettier --write .",
     "format:check": "prettier --check ."

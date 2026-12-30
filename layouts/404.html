@@ -1,0 +1,17 @@
+{{ define "main" }}
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>{{ T "not_found" }}</h1>
+      <p class="lead">{{ T "not_found_text" }}</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="{{ "/" | relLangURL }}">{{ T "not_found_home" }} {{ partial "icon.html" "arrow-right-line" }}</a>
+        <a class="btn btn-secondary" href="{{ "/courses/" | relLangURL }}">{{ T "nav_courses" }}</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      {{ partial "mascot.html" (dict "src" "img/nestor/nestor-support.png" "alt" "" "width" 340 "loading" "eager") }}
+    </div>
+  </div>
+</section>
+{{ end }}
