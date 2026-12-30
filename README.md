@@ -45,6 +45,9 @@ Every push to `main` builds the site and commits the output to the
 `gh-pages` branch (`.github/workflows/publish-site.yml`), as plakar.io does.
 Pull `gh-pages` to get the built site; `static/CNAME` sets the custom domain.
 
+A `vX.Y.Z-rc.N` tag also builds an image (`.github/workflows/publish-image.yml`),
+which https://academy.stg.plakar.io/ picks up by itself.
+
 ## Languages
 
 `en`, `fr`, `es`. Every URL carries its language prefix. A page with
